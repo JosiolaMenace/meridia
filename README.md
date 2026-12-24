@@ -8,15 +8,15 @@
 
 <p align="center">
   <a href="https://github.com/JosiolaMenace/meridia/releases/latest"><b>Télécharger</b></a> ·
-  <a href="docs/meridia-demo.mp4"><b>Voir la démo (90 s)</b></a> ·
+  <a href="https://github.com/JosiolaMenace/meridia/releases/download/v1.1.1/meridia-demo.mp4"><b>Vidéo de démo (90 s)</b></a> ·
   <a href="#apprendre-la-géographie-avec-méridia"><b>Fonctions</b></a> ·
   <a href="#questions-fréquentes"><b>Questions</b></a> ·
   <a href="#english"><b>English</b></a>
 </p>
 
 <p align="center">
-  <a href="docs/meridia-demo.mp4"><img src="docs/images/meridia-demo-extrait.webp" alt="Extrait animé de Méridia : globe à faire tourner, parcours des Antilles, frontières à travers l'histoire et quiz sur les pays d'Europe" width="900"></a>
-  <br><sub>Un extrait. Clique dessus pour la vidéo complète avec le son, aussi disponible <a href="https://github.com/JosiolaMenace/meridia/releases/download/v1.1.1/meridia-demo.mp4">en 1080p</a>.</sub>
+  <a href="https://github.com/JosiolaMenace/meridia/releases/download/v1.1.1/meridia-demo.mp4"><img src="docs/images/meridia-demo-extrait.webp" alt="Extrait animé de Méridia : globe à faire tourner, parcours des Antilles, frontières à travers l'histoire et quiz sur les pays d'Europe" width="900"></a>
+  <br><sub>Un extrait. Clique dessus pour télécharger la vidéo complète, avec le son (90 s, 9 Mo).</sub>
 </p>
 
 ## Apprendre la géographie avec Méridia
