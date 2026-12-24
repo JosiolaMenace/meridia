@@ -1,0 +1,119 @@
+{
+  "name": "meridia",
+  "productName": "Meridia",
+  "version": "1.1.1",
+  "description": "Atlas et jeu de géographie : mémorisation, quiz, fiches pays, frontières et drapeaux à travers le temps",
+  "author": "JosiolaMenace",
+  "license": "GPL-3.0-only",
+  "homepage": "https://github.com/JosiolaMenace/meridia",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JosiolaMenace/meridia.git"
+  },
+  "keywords": [
+    "geographie",
+    "atlas",
+    "quiz",
+    "drapeaux",
+    "capitales",
+    "cartes-historiques",
+    "geography"
+  ],
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --port 5199 --strictPort",
+    "data": "node scripts/build-data.mjs",
+    "demo": "sh demo/monter.sh",
+    "check": "tsc --noEmit && node scripts/check-content.mjs",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "app": "npm run build && electron .",
+    "dist:mac": "npm run build && electron-builder --mac dmg --arm64 --x64",
+    "dist:win": "npm run build && electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "d3-geo": "^3.1.2",
+    "d3-geo-projection": "^4.0.1",
+    "d3-selection": "^3.0.1",
+    "d3-transition": "^3.0.2",
+    "d3-zoom": "^3.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.1",
+    "@types/d3-selection": "^3.0.14",
+    "@types/d3-transition": "^3.0.9",
+    "@types/d3-zoom": "^3.0.9",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "flag-icons": "^7.9.0",
+    "mapshaper": "^0.8.28",
+    "topojson-server": "^3.0.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "world-atlas": "^2.0.2",
+    "world-countries": "^5.1.0"
+  },
+  "build": {
+    "appId": "fr.meridia.atlas",
+    "productName": "Meridia",
+    "electronLanguages": [
+      "fr",
+      "en"
+    ],
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "LICENSE",
+      "package.json",
+      "!node_modules/**"
+    ],
+    "icon": "build/icon.png",
+    "mac": {
+      "category": "public.app-category.education",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "artifactName": "Meridia-${version}-mac-${arch}.${ext}",
+      "extendInfo": {
+        "CFBundleDisplayName": "Méridia"
+      }
+    },
+    "dmg": {
+      "title": "Méridia"
+    },
+    "win": {
+      "artifactName": "Meridia-${version}-windows-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Méridia",
+      "language": "1036",
+      "installerLanguages": [
+        "fr_FR"
+      ],
+      "artifactName": "Meridia-${version}-windows-installation.${ext}"
+    }
+  }
+}

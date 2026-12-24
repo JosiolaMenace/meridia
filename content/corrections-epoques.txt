@@ -1,0 +1,258 @@
+# années|nom dans la source (traduit)|nom correct à cette date|puissance ( = garder, vide indépendant )
+# Antiquité et Moyen Âge
+bc200|Bactriane|Royaume gréco-bactrien|
+bc200|Bosporan Kingdom|Royaume du Bosphore|
+1000|Finlande|Finlande|
+1200|Califat fatimide|Sultanat ayyoubide|
+1200|Empire ghaznévide|Sultanat ghuride|
+1200|Liao|Dynastie Jin des Jürchen|
+1200|Empire toltèque|Cités de Méso-Amérique|
+800|Empire toltèque|Cités de Méso-Amérique|
+1200|Empire huari|Royaumes andins|
+1200|Empire de Tiwanaku|Royaumes aymaras|
+1200,1279|Premier Empire bulgare|Second Empire bulgare|
+1400|Premier Empire bulgare|Bulgarie ottomane|Empire ottoman
+1279|Kediri|Royaume de Singasari|
+1400|Grand Khanat (dynastie Yuan)|Empire Ming (Chine)|
+1400|Tibet|Tibet|
+1400|Royaume de Pagan|Royaume d'Ava|
+1400|République de Novgorod|République de Novgorod|
+1400|Japon (shogunat de Kamakura)|Japon (shogunat Ashikaga)|
+1400|Empire de Srivijaya|Empire de Majapahit|
+1400|Kediri|Empire de Majapahit|
+1400|Empire chola|Empire de Vijayanagar|
+1400|Pandya state|Empire de Vijayanagar|
+1400|Sultanat seldjoukide|Beyliks d'Anatolie|
+1400|Horde blanche|Horde blanche|Horde d'or
+1400|Horde bleue|Horde bleue|Horde d'or
+1492,1530,1600,1700,1783,1815|République du Congo|Royaume du Kongo|
+# Époque moderne
+1600|Maroc wattasside|Maroc saadien|
+1600,1700,1783|Empire songhaï|Pachalik de Tombouctou|
+1700|New Amsterdam|New York|Angleterre
+1700|Brésil néerlandais|Brésil portugais|Portugal
+1700|Formose néerlandaise|Empire Qing (Chine)|
+1700|Middag Kingdom|Empire Qing (Chine)|
+1700|Chine (chute des Ming)|Empire Qing (Chine)|
+1700|Franche-Comté|France|
+1700|Royaume de Naples|Royaume de Naples|Habsbourg d'Espagne
+1700|Royaume de Sicile|Royaume de Sicile|Habsbourg d'Espagne
+1700|Sardinia|Sardaigne|Habsbourg d'Espagne
+1700,1783,1815|Hong Kong|Empire Qing (Chine)|
+1783|Province de Québec|Province de Québec|Royaume-Uni
+1783|Acadian Peninsula (UK)|Nouvelle-Écosse|Royaume-Uni
+1783,1815|Bahamas|Bahamas|Royaume-Uni
+1783,1815|Dominique|Dominique|Royaume-Uni
+1783,1815|Philippines|Philippines|Espagne
+1783,1815|Goa|Goa|Portugal
+1783,1815|Indes néerlandaises|Indes néerlandaises|Pays-Bas
+1783,1815|Malaisie|Sultanats malais|
+1783,1880|Papouasie-Nouvelle-Guinée|Peuples papous|
+1783,1815|Mozambique portugais|Mozambique portugais|Portugal
+1783,1815|Guinée portugaise|Guinée portugaise|Portugal
+1783|Travancore|Travancore|
+1783|Bhoutan|Bhoutan|
+1815|Mysore|Mysore|Compagnie britannique des Indes orientales
+1815|Royaume-Uni de Grande-Bretagne et d'Irlande|Royaume-Uni|
+1815|Canada|Canada britannique|Royaume-Uni
+1815|Colonie du Cap|Colonie du Cap|Royaume-Uni
+1815|Ceylan|Ceylan|Royaume-Uni
+1815|Sierra Leone|Sierra Leone|Royaume-Uni
+1815|Barbade|Barbade|Royaume-Uni
+1815|Angola|Angola portugais|Portugal
+1815|Égypte|Égypte|Empire ottoman
+1815|Somalie|Sultanats somalis|
+1815|Guyane|Guyane|France
+# 1880
+1880|Allemagne|Empire allemand|
+1880|Indochine française|Cochinchine et Cambodge|France
+1880|République du Congo|Congo français|France
+1880|Côte d'Ivoire|Comptoirs de Côte d'Ivoire|France
+1880|Bosnie-Herzégovine|Bosnie-Herzégovine|Autriche-Hongrie
+1880|Bénin|Royaume du Bénin|
+1880|Taïwan|Empire Qing (Chine)|
+1880|Philippines|Philippines|Espagne
+1880|Malaisie|Malaisie|Royaume-Uni
+1880|Canada|Canada|Royaume-Uni
+1880|Harer (Egypt)|Harar|Égypte
+1880|Lagos|Lagos|Royaume-Uni
+1880|Samoa américaines|Samoa|
+1880|Colonie du Cap|Colonie du Cap|Royaume-Uni
+1880|Basutoland|Basutoland|Royaume-Uni
+1880|Natal|Natal|Royaume-Uni
+1880|Griqualand West|Griqualand-Occidental|Royaume-Uni
+1880|Ceylan|Ceylan|Royaume-Uni
+1880|Fidji|Fidji|Royaume-Uni
+1880|Gambie|Gambie|Royaume-Uni
+1880|Sierra Leone|Sierra Leone|Royaume-Uni
+1880|Maoris|Nouvelle-Zélande|Royaume-Uni
+1880|Australie-Méridionale|Australie-Méridionale|Royaume-Uni
+1880|Australie-Occidentale|Australie-Occidentale|Royaume-Uni
+1880|Nouvelle-Galles du Sud|Nouvelle-Galles du Sud|Royaume-Uni
+1880|Queensland|Queensland|Royaume-Uni
+1880|Victoria|Victoria|Royaume-Uni
+1880|Territoire du Nord|Territoire du Nord|Royaume-Uni
+1880|Guinée portugaise|Guinée portugaise|Portugal
+1880|Gabon|Gabon|France
+1880|Guyane|Guyane|France
+1880|Guyane britannique|Guyane britannique|Royaume-Uni
+1880|Guyane néerlandaise|Guyane néerlandaise|Pays-Bas
+1880|Malte|Malte|Royaume-Uni
+# 1914
+1914|Empire Qing (Chine)|République de Chine|
+1914|Arménie|Empire russe|Russie
+1914|Azerbaïdjan|Empire russe|Russie
+1914|Géorgie|Empire russe|Russie
+1914|Islande|Islande|Danemark
+1914|Libye|Libye italienne|Italie
+1914|Maroc|Maroc|France
+1914,1920|Tunisie|Tunisie|France
+1914|Papouasie-Nouvelle-Guinée|Nouvelle-Guinée|
+1914|Philippines|Philippines|États-Unis
+1914|Porto Rico|Porto Rico|États-Unis
+1914|Angola|Angola portugais|Portugal
+1914|Mozambique|Mozambique portugais|Portugal
+1914|Djibouti|Côte française des Somalis|France
+1914|Guinée portugaise|Guinée portugaise|Portugal
+1914|Indes néerlandaises|Indes néerlandaises|Pays-Bas
+1914|Koweït|Koweït|Royaume-Uni
+1914|Rhodésie|Rhodésie|Royaume-Uni
+# 1920 : l'URSS naît en décembre 1922
+1920|URSS|Russie soviétique|
+1920|Arménie|Arménie soviétique|Russie soviétique
+1920|Azerbaïdjan|Azerbaïdjan soviétique|Russie soviétique
+1920|Ukraine|Ukraine soviétique|Russie soviétique
+1920|East Prussia|Prusse-Orientale|Allemagne
+1920|Hail|Émirat de Haïl|
+1920|Iran|Perse|
+1920|Mandchourie|Mandchourie|Chine (seigneurs de la guerre)
+1920|Indochine française|Indochine française|France
+1920|Annam|Indochine française|France
+1920,1938|Cochinchine|Indochine française|France
+1920,1938,1945|Burundi|Ruanda-Urundi belge|Belgique
+1945|Rwanda|Ruanda-Urundi belge|Belgique
+1920|Ghana|Côte-de-l'Or|Royaume-Uni
+1920|Maroc|Maroc|France
+1920|Érythrée|Érythrée italienne|Italie
+1920|Indes néerlandaises|Indes néerlandaises|Pays-Bas
+1920|Philippines|Philippines|États-Unis
+1920|Madagascar français|Madagascar français|France
+1920,1938|Togo|Togo français|France
+1920,1938|Soudan|Soudan anglo-égyptien|Royaume-Uni
+1945|Soudan|Soudan anglo-égyptien|Royaume-Uni
+# 1938
+1938|Cambodge|Indochine française|France
+1938|Laos|Indochine française|France
+1938|Israël|Palestine mandataire|Royaume-Uni
+1938|Libye|Libye italienne|Italie
+1938|Chine (seigneurs de la guerre)|République de Chine|
+1938|Tunisie|Tunisie|France
+1938|Côte française des Somalis|Côte française des Somalis|France
+# 1945
+1945|Chine|République de Chine|
+1945|Taïwan|République de Chine|
+1945|Mandchourie|République de Chine|
+1945|Israël|Palestine mandataire|Royaume-Uni
+1945|Jordanie|Transjordanie|Royaume-Uni
+1945|Égypte|Égypte|
+1945|Birmanie|Birmanie|Royaume-Uni
+1945|Philippines|Philippines|États-Unis
+1945|Burkina Faso|Haute-Volta|France
+1945|Bénin|Dahomey|France
+1945|Cameroun|Cameroun français|France
+1945|Gabon|Gabon|France
+1945|Togo|Togo français|France
+1945|République centrafricaine|Oubangui-Chari|France
+1945|République du Congo|Moyen-Congo|France
+1945|Mali|Soudan français|France
+1945|Guinée|Guinée française|France
+1945|Congo belge|Congo belge|Belgique
+1945|Indonésie|Indonésie (indépendance proclamée)|Pays-Bas
+1945|Djibouti|Côte française des Somalis|France
+1945|Rhodésie|Rhodésie du Sud|Royaume-Uni
+1945|Somalie|Somalie italienne (occupation britannique)|Royaume-Uni
+1945|Koweït|Koweït|Royaume-Uni
+1945|Annam|Indochine française|France
+1945|Cochinchine|Indochine française|France
+1945|Tonkin|Indochine française|France
+1945|Laos|Indochine française|France
+1945|Cambodge|Indochine française|France
+# Colonies et mandats du XXe siècle
+1938,1945,1960|Namibie|Sud-Ouest africain|Afrique du Sud
+1914,1920,1938,1945,1960|Botswana|Bechuanaland|Royaume-Uni
+1914,1920,1938,1945,1960|Lesotho|Basutoland|Royaume-Uni
+1880,1914,1920,1938,1945,1960|Eswatini|Swaziland|Royaume-Uni
+1914,1920,1938,1945,1960|Malawi|Nyassaland|Royaume-Uni
+1945|Nyassaland|Nyassaland|Royaume-Uni
+1920,1945,1960|Zambie|Rhodésie du Nord|Royaume-Uni
+1920,1945,1960|Zimbabwe|Rhodésie du Sud|Royaume-Uni
+1920,1938,1945,1960|Tanzanie|Tanganyika|Royaume-Uni
+1914,1920,1938,1945,1960|Ouganda|Ouganda|Royaume-Uni
+1920,1938,1945,1960|Kenya|Kenya|Royaume-Uni
+1914,1920,1938,1945,1960|Nigeria|Nigeria|Royaume-Uni
+1914,1920,1938,1945,1960|Gambie|Gambie|Royaume-Uni
+1914,1920,1938,1945,1960|Sierra Leone|Sierra Leone|Royaume-Uni
+1880,1914,1920,1938,1945,1960|Belize|Honduras britannique|Royaume-Uni
+1914,1920,1938,1945,1960|Guyana|Guyane britannique|Royaume-Uni
+1914,1920,1938,1945|Guyane|Guyane|France
+1914,1920,1938,1945,1960|Suriname|Suriname|Pays-Bas
+1914,1920,1938|Ceylan|Ceylan|Royaume-Uni
+1945|Sri Lanka|Ceylan|Royaume-Uni
+1960|Sri Lanka|Ceylan|
+1914,1920,1938,1945|Malaisie|Malaisie britannique|Royaume-Uni
+1914,1920,1938,1945,1960|Brunei|Brunei|Royaume-Uni
+1914,1920,1938,1945,1960|Fidji|Fidji|Royaume-Uni
+1920,1938,1945,1960|Papouasie-Nouvelle-Guinée|Papouasie et Nouvelle-Guinée|Australie
+1920,1938,1945,1960|Samoa|Samoa occidentales|Nouvelle-Zélande
+1914|Samoa|Samoa allemandes|Empire allemand
+1920,1938,1945,1960|Trinidad|Trinité-et-Tobago|Royaume-Uni
+1920,1938,1945,1960|Jamaïque|Jamaïque|Royaume-Uni
+1920,1938,1945,1960|Bahamas|Bahamas|Royaume-Uni
+1914,1920,1938,1945|Barbade|Barbade|Royaume-Uni
+1914|Malte|Malte|Royaume-Uni
+1920,1938|Angola|Angola portugais|Portugal
+1960|Angola|Angola portugais|Portugal
+1920,1960|Mozambique|Mozambique portugais|Portugal
+1920,1938,1945,1960|Guinée-Bissau|Guinée portugaise|Portugal
+1880|Qatar|Qatar|Empire ottoman
+1920,1938,1945,1960|Qatar|Qatar|Royaume-Uni
+1914|Qatar|Qatar|
+1938|États de la Trêve|États de la Trêve|Royaume-Uni
+1945,1960|Émirats arabes unis|États de la Trêve|Royaume-Uni
+# 1960, au 1er janvier 1961 près : dix-sept pays africains viennent de naître
+1960|Nigeria|Nigeria|
+1960|Burkina Faso|Haute-Volta|
+1960|Bénin|Dahomey|
+1960|Congo belge|Congo (Léopoldville)|
+1960|République du Congo|Congo (Brazzaville)|
+1960|Djibouti|Côte française des Somalis|France
+1960|Rwanda|Ruanda-Urundi belge|Belgique
+1960|Burundi|Ruanda-Urundi belge|Belgique
+1960|Algérie française|Algérie française|France
+1960|Tibet|Chine|
+1960|Égypte|République arabe unie|
+1960|Syrie|République arabe unie|
+1960|Érythrée|Éthiopie|
+1960|Koweït|Koweït|Royaume-Uni
+1960|Viêt Nam|Viêt Nam (Nord et Sud)|
+1960|Yémen|Yémen (Nord) et Aden|
+1960|Groenland|Groenland|Danemark
+1960|Guyane|Guyane|France
+1960|Malaisie|Malaisie|
+1960|Porto Rico|Porto Rico|États-Unis
+# 1994
+1994|Congo belge|Zaïre|
+1994|Serbie|Yougoslavie (Serbie-et-Monténégro)|
+1994|Monténégro|Yougoslavie (Serbie-et-Monténégro)|
+1994|Macédoine du Nord|Macédoine|
+1994|Eswatini|Swaziland|
+1994|Sahara occidental|Sahara occidental|
+1994|Groenland|Groenland|Danemark
+1994|Guyane|Guyane|France
+1938|Hedjaz|Arabie saoudite|
+1938|Émirat de Bin Shaalan|Arabie saoudite|
+1938|Hail|Arabie saoudite|
+1920|Biélorussie|Biélorussie soviétique|Russie soviétique
+1000,1200|Mali|Royaumes malinkés|
+1279|Ryazan|Principautés russes|Empire mongol
+1815|Annam|Empire d'Annam (Viêt Nam)|

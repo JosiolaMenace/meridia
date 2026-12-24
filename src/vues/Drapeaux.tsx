@@ -1,0 +1,13 @@
+import {useMemo,useState} from 'react';
+import {ANCIENS,CONTINENTS,P,PAYS,PIEGES,ancien,drapeau} from '../lib/donnees';
+import {Entete} from '../ui/Globe';
+import {norm} from '../lib/texte';
+import {regler,useEtat} from '../lib/progres';
+import type {Aller} from '../App';
+export function Drapeaux({aller}:{aller:Aller}){
+  const o=useEtat().prefs.drapeaux;const [s,setS]=useState('');const pays=useMemo(()=>[...new Set(ANCIENS.map(a=>a.p))].sort((a,b)=>P[a].nom.localeCompare(P[b].nom,'fr')),[]);const ok=(id:string)=>!s||norm(P[id].nom).includes(norm(s));
+  const vus=pays.filter(ok);
+  return <section className="page"><Entete titre="Drapeaux" scene="drapeaux" txt="Ils ont changé avec les régimes, les guerres et les indépendances."><div className="reglages"><div className="bascule" role="group">{([['temps','À travers le temps'],['pieges','À ne pas confondre'],['tous','Les 197']] as const).map(([k,t])=><button key={k} aria-pressed={o===k} onClick={()=>regler({drapeaux:k})}>{t}</button>)}</div>{o!=='pieges'&&<input className="filtre" value={s} onChange={e=>setS(e.target.value)} placeholder="Filtrer par pays" aria-label="Filtrer par pays"/>}</div></Entete>
+    {o==='temps'&&(vus.length?<div className="evolutions">{vus.map(id=>{const l=ANCIENS.filter(a=>a.p===id).sort((a,b)=>a.d-b.d);return <article key={id}><h2><button className="lien" onClick={()=>aller({v:'explorer',pays:id})}>{P[id].nom}</button></h2><div className="rang">{l.map(a=><figure key={a.img}><img src={ancien(a.img)} alt={`${P[id].nom}, ${a.n}`} loading="lazy"/><figcaption><time>{a.d} – {a.f}</time><b>{a.n}</b><span>{a.t}</span></figcaption></figure>)}<figure className="actuel"><img src={drapeau(id)} alt={`${P[id].nom}, drapeau actuel`} loading="lazy"/><figcaption><time>Aujourd’hui</time><b>Drapeau actuel</b>{id==='AFG'&&<span>Celui que reconnaît l’ONU. Les talibans utilisent un drapeau blanc.</span>}</figcaption></figure></div></article>})}</div>:<p>Pas d’ancien drapeau pour « {s} » dans l’atlas. Essaie l’onglet « Les 197 ».</p>)}
+    {o==='pieges'&&<div className="pieges">{PIEGES.map(p=><article key={p.t}><div className="paire">{p.pays.map(i=><figure key={i}><img src={drapeau(i)} alt=""/><figcaption>{P[i].nom}</figcaption></figure>)}</div><p>{p.x}</p></article>)}</div>}
+    {o==='tous'&&CONTINENTS.map(c=>{const l=PAYS.filter(p=>p.cont===c&&ok(p.id)).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));return l.length?<div key={c}><h2 className="sec">{c}</h2><div className="mur">{l.map(p=><button key={p.id} onClick={()=>aller({v:'explorer',pays:p.id})}><img src={drapeau(p.id)} alt="" loading="lazy"/>{p.nom}</button>)}</div></div>:null})}</section>}

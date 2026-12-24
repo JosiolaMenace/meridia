@@ -1,0 +1,501 @@
+=ATG|Saint John's
+A Deux îles et, dit-on, une plage pour chaque jour de l'année.
+E 1632|Colonisation anglaise.
+E 1784|Horatio Nelson y commande la base navale.
+E 1981|Indépendance.
+E 2017|L'ouragan Irma rend Barbuda inhabitable pendant des mois.
+H Vere Bird (1910-1999)|Premier chef du gouvernement.
+H Viv Richards (né en 1952)|Légende du cricket.
+I Elle se vante d'avoir 365 plages.
+I L'amiral Nelson y détesta son séjour.
+I L'une de ses deux îles fut entièrement évacuée en 2017.
+I Un V et un soleil levant ornent son drapeau.
+M Juste au nord de la Guadeloupe, au coude de l'arc antillais.
+K SAINT JOHN'S : Jean a 365 jours de plage.
+=ARG|Buenos Aires
+A Le pays du tango, de la pampa et de Messi.
+E 1816|Indépendance vis-à-vis de l'Espagne.
+E 1946|Juan Perón est élu président.
+E 1976|Une dictature militaire fait jusqu'à 30 000 disparus.
+E 1982|Défaite aux Malouines face au Royaume-Uni.
+H José de San Martín (1778-1850)|Libérateur du sud du continent.
+H Eva Perón (1919-1952)|« Evita », icône populaire.
+H Che Guevara (1928-1967)|Révolutionnaire né à Rosario.
+I Son nom vient d'un métal qu'on n'y a presque pas trouvé.
+I Le plus haut sommet hors d'Asie s'y élève.
+I Un pape élu en 2013 y est né.
+I Maradona et Messi y sont des dieux.
+M La longue pointe à droite du Chili.
+K BUENOS AIRES : du « bon air » pour danser le tango.
+=BHS|Nassau
+A Environ 700 îles basses entre Floride et Cuba.
+E 1492|Christophe Colomb touche terre pour la première fois en Amérique.
+E 1718|Le gouverneur Woodes Rogers chasse les pirates.
+E 1973|Indépendance.
+H Lynden Pindling (1930-2000)|Père de la nation.
+H Barbe Noire (vers 1680-1718)|Pirate basé à Nassau.
+I Colomb y a touché terre en 1492.
+I Des cochons nageurs y accueillent les touristes.
+I Une république de pirates y a existé.
+I Son nom viendrait de « mer peu profonde ».
+M Les îles les plus au nord, au-dessus de Cuba, face à Miami.
+K NASSAU : la « nasse, oh ! » des pirates, pleine de poissons.
+=BLZ|Belmopan
+A Le seul pays anglophone d'Amérique centrale.
+E 562|La cité maya de Caracol triomphe de sa grande rivale Tikal.
+E 1862|Colonie du Honduras britannique.
+E 1970|La capitale quitte la côte, menacée par les ouragans.
+E 1981|Indépendance.
+H George Cadle Price (1919-2011)|Père de la nation.
+I Un trou bleu presque parfaitement rond y attire les plongeurs.
+I Des êtres humains figurent sur son drapeau.
+I La deuxième barrière de corail du monde longe sa côte.
+I Il s'appelait Honduras britannique.
+M Le petit timbre collé au dos du Yucatán, à côté du Guatemala.
+K BELMOPAN : BELize + rivière MOPAN.
+=BOL|Sucre
+A Un haut pays andin privé de mer.
+E 1545|Découverte de la montagne d'argent de Potosí.
+E 1825|Indépendance, au nom de Bolívar.
+E 1884|Perte de l'accès à la mer au profit du Chili.
+E 2006|Evo Morales, premier président issu des peuples indigènes.
+H Simón Bolívar (1783-1830)|Libérateur qui a donné son nom au pays.
+H Túpac Katari (vers 1750-1781)|Chef d'une révolte aymara.
+H Evo Morales (né en 1959)|Président issu des peuples indigènes.
+I Il a une marine militaire, mais pas de mer.
+I Le plus grand désert de sel du monde s'y étend.
+I Il a deux drapeaux officiels, dont un damier arc-en-ciel.
+I Che Guevara y a été tué.
+M Au milieu du continent, sans mer, entre Brésil et Chili.
+K SUCRE : le « sucre » blanc du désert de sel. Le gouvernement est à La Paz.
+=BRA|Brasilia
+A La moitié de l'Amérique du Sud.
+E 1500|Pedro Álvares Cabral aborde la côte.
+E 1822|Indépendance sous l'empereur Pierre Ier.
+E 1888|Abolition de l'esclavage, la dernière du continent.
+E 1960|Brasilia devient capitale.
+H Zumbi (1655-1695)|Chef d'une communauté d'esclaves libres.
+H Pierre II (1825-1891)|Empereur pendant près de cinquante ans.
+H Pelé (1940-2022)|Triple champion du monde de football.
+I Il porte le nom d'un bois qui servait de teinture rouge.
+I Il a été le siège de l'empire de son propre colonisateur.
+I Sa capitale vue du ciel a la forme d'un avion.
+I Il a gagné cinq Coupes du monde de football.
+M L'énorme bloc qui touche presque tous les pays du continent.
+K BRASILIA : le BRÉSIL en -ia. Ni Rio, ni São Paulo !
+=BRB|Bridgetown
+A La plus orientale des Antilles, république depuis 2021.
+E 1627|Première colonie anglaise.
+E 1816|Révolte d'esclaves menée par Bussa.
+E 1966|Indépendance.
+E 2021|Elle cesse de reconnaître la monarchie britannique.
+H Errol Barrow (1920-1987)|Père de l'indépendance.
+H Rihanna (née en 1988)|Chanteuse, proclamée héroïne nationale.
+I George Washington n'a fait qu'un voyage hors d'Amérique du Nord : c'était ici.
+I Le trident brisé de Neptune orne son drapeau.
+I Le plus vieux rhum commercial encore produit y est né en 1703.
+I Rihanna y est née.
+M Elle fait bande à part, seule à l'est de l'arc.
+K BRIDGETOWN : la « ville du pont », où passe Rihanna.
+=CAN|Ottawa
+A Le deuxième plus vaste pays du monde.
+E 1608|Samuel de Champlain fonde Québec.
+E 1759|Les Britanniques gagnent la bataille des plaines d'Abraham.
+E 1867|Naissance de la Confédération.
+E 1982|La Constitution est rapatriée.
+H Samuel de Champlain (vers 1567-1635)|Père de la Nouvelle-France.
+H John A. Macdonald (1815-1891)|Premier Premier ministre.
+H Terry Fox (1958-1981)|Coureur devenu symbole de la lutte contre le cancer.
+I Aucun pays ne possède plus de lacs.
+I Il a les plus longues côtes du monde.
+I L'insuline y a été découverte.
+I Une feuille rouge orne son drapeau.
+M Tout le nord de l'Amérique, sauf l'Alaska.
+K OTTAWA : « ôte-toi » de là, dit l'élan. Ni Toronto, ni Montréal !
+=CHL|Santiago
+A Un ruban de 4 300 km entre Andes et Pacifique.
+E 1541|Pedro de Valdivia fonde Santiago.
+E 1818|Indépendance.
+E 1960|Le séisme le plus puissant jamais enregistré.
+E 1973|Pinochet renverse Salvador Allende.
+H Bernardo O'Higgins (1778-1842)|Libérateur du pays.
+H Salvador Allende (1908-1973)|Président mort pendant le coup d'État.
+H Pablo Neruda (1904-1973)|Poète, prix Nobel.
+I Le plus fort séisme jamais mesuré l'a frappé.
+I Les géants de pierre de l'île de Pâques lui appartiennent.
+I Certains des plus grands télescopes du monde sont dans son désert.
+I Il est plus de vingt fois plus long que large.
+M Le piment (chili) le long du Pacifique.
+K SANTIAGO : le « santiag » (botte) au bout du piment.
+=COL|Bogota
+A Le seul pays d'Amérique du Sud bordé par deux océans.
+E 1538|Les Espagnols fondent Bogota.
+E 1819|Victoire de Bolívar à Boyacá.
+E 1948|L'assassinat de Gaitán ouvre une longue période de violence.
+E 2016|Accord de paix avec les FARC.
+H Gabriel García Márquez (1927-2014)|Auteur de Cent ans de solitude.
+H Francisco de Paula Santander (1792-1840)|Homme d'État fondateur.
+H Pablo Escobar (1949-1993)|Chef du cartel de Medellín.
+I La légende de l'Eldorado est née d'un de ses lacs.
+I Des hippopotames y prolifèrent à cause d'un narcotrafiquant.
+I Ses émeraudes sont les plus réputées du monde.
+I Shakira et Botero y sont nés.
+M Le coin nord-ouest, attaché au Panama.
+K BOGOTA : un « beau gâteau » avec le café.
+=CRI|San José
+A Un pays sans armée et couvert de parcs naturels.
+E 1821|Indépendance vis-à-vis de l'Espagne.
+E 1856|Victoire sur l'aventurier américain William Walker.
+E 1948|L'armée est abolie.
+E 1987|Óscar Arias reçoit le prix Nobel de la paix.
+H Juan Santamaría (1831-1856)|Tambour, héros national.
+H José Figueres (1906-1990)|Président qui supprima l'armée.
+I Sa salutation nationale est « pura vida ».
+I Son armée a été supprimée en 1948.
+I Environ 5 % de la biodiversité mondiale s'y concentre.
+I Son nom promet une côte pleine de richesses.
+M Entre Nicaragua et Panama : l'avant-dernier maillon.
+K SAN JOSÉ : Joseph sur la « côte riche ».
+=CUB|La Havane
+A La plus grande île des Antilles, communiste depuis 1959.
+E 1511|Conquête espagnole.
+E 1902|Indépendance sous tutelle américaine.
+E 1959|Fidel Castro renverse Batista.
+E 1962|La crise des missiles amène le monde au bord du nucléaire.
+H José Martí (1853-1895)|Poète et héros de l'indépendance.
+H Fidel Castro (1926-2016)|Chef de la révolution.
+I Le plus petit oiseau du monde y vit.
+I Une base militaire américaine occupe un bout de son territoire.
+I Les voitures américaines des années 1950 y roulent encore.
+I Cigares, salsa et mojito.
+M Le crocodile allongé sous la Floride.
+K LA HAVANE : le havane est un cigare.
+=DMA|Roseau
+A L'« île nature », à ne pas confondre avec la République dominicaine.
+E 1493|Colomb l'aperçoit un dimanche.
+E 1763|La France la cède à la Grande-Bretagne.
+E 1978|Indépendance.
+E 2017|L'ouragan Maria la dévaste.
+H Eugenia Charles (1919-2005)|Première femme chef de gouvernement des Caraïbes.
+H Jean Rhys (1890-1979)|Romancière née à Roseau.
+I Un perroquet violet orne son drapeau.
+I Un lac y bout en permanence.
+I La plus grande communauté kalinago y vit.
+I Elle porte le nom d'un jour de la semaine.
+M Prise en sandwich entre Guadeloupe et Martinique.
+K ROSEAU : un « roseau » dans une île de rivières.
+=DOM|Saint-Domingue
+A La partie orientale et hispanophone d'Hispaniola.
+E 1496|Fondation de Saint-Domingue, plus vieille ville européenne des Amériques.
+E 1844|Indépendance vis-à-vis d'Haïti.
+E 1930|Début de la dictature de Trujillo.
+E 1960|Assassinat des sœurs Mirabal.
+H Juan Pablo Duarte (1813-1876)|Père de la patrie.
+H Les sœurs Mirabal (mortes en 1960)|Opposantes devenues symbole mondial.
+H Rafael Trujillo (1891-1961)|Dictateur.
+I Une Bible figure au centre de son drapeau.
+I La Journée contre les violences faites aux femmes y a son origine.
+I La plus ancienne cathédrale des Amériques s'y trouve.
+I Merengue, bachata et Punta Cana.
+M La plus grande moitié d'Hispaniola, à droite d'Haïti. D comme Droite.
+K SAINT-DOMINGUE : le saint de tous les « Dominicains ».
+=ECU|Quito
+A Le pays de l'équateur et des Galápagos.
+E 1534|Les Espagnols refondent Quito.
+E 1822|Victoire de Sucre au Pichincha.
+E 1830|Séparation d'avec la Grande Colombie.
+E 2000|Le dollar américain devient la monnaie.
+H Atahualpa (vers 1500-1533)|Dernier souverain inca, lié à Quito.
+H Eloy Alfaro (1842-1912)|Président réformateur.
+I Son plus haut sommet est le point le plus éloigné du centre de la Terre.
+I Le chapeau « panama » vient en réalité de là.
+I Darwin y a observé des pinsons.
+I Il porte le nom d'une ligne imaginaire.
+M Le petit pays du Pacifique, entre Colombie et Pérou.
+K QUITO : « quitte haut » : l'une des capitales les plus hautes du monde.
+=GRD|Saint-Georges
+A L'île aux épices.
+E 1650|Les Français s'installent.
+E 1974|Indépendance.
+E 1979|Révolution de Maurice Bishop.
+E 1983|Invasion américaine.
+H Maurice Bishop (1944-1983)|Premier ministre révolutionnaire, exécuté.
+H Kirani James (né en 1992)|Champion olympique du 400 m.
+I Une épice figure sur son drapeau.
+I Le premier parc de sculptures sous-marines y a été créé.
+I Reagan y a envoyé ses soldats en 1983.
+I Elle porte le nom d'un fruit… ou d'une arme.
+M L'avant-dernière île au sud, avant Trinité : le G de « La Vague Gronde » (Lucie, Vincent, Grenade).
+K SAINT-GEORGES dégoupille la grenade.
+=GTM|Guatemala
+A Le cœur du monde maya.
+E 250|Début de l'âge classique maya ; Tikal rayonne.
+E 1821|Indépendance.
+E 1954|Un coup d'État organisé par la CIA renverse Árbenz.
+E 1996|Fin de trente-six ans de guerre civile.
+H Tecún Umán (vers 1500-1524)|Chef quiché mort face aux Espagnols.
+H Rigoberta Menchú (née en 1959)|Militante maya, prix Nobel de la paix.
+I Son oiseau national a donné son nom à sa monnaie.
+I Des cerfs-volants géants y honorent les morts.
+I La base rebelle du premier Star Wars y a été filmée.
+I Plus de vingt langues mayas y sont parlées.
+M Juste sous le Mexique : la première marche de l'escalier.
+K GUATEMALA (ville) : même nom que le pays.
+=GUY|Georgetown
+A Le seul pays anglophone d'Amérique du Sud.
+E 1616|Les Néerlandais bâtissent un fort sur l'Essequibo.
+E 1966|Indépendance.
+E 1978|Suicide collectif de la secte de Jonestown.
+E 2015|Découverte d'immenses gisements de pétrole au large.
+H Cuffy (mort en 1763)|Chef d'une révolte d'esclaves.
+H Cheddi Jagan (1918-1997)|Père de la nation.
+I Sa croissance économique a été la plus forte du monde dans les années 2020.
+I Plus de 900 personnes d'une secte y sont mortes en 1978.
+I Le Venezuela revendique les deux tiers de son territoire.
+I Il est voisin du Suriname et proche d'une région française.
+M À droite du Venezuela : GUyana, SUriname, Guyane française, d'ouest en est.
+K GEORGETOWN : la ville du roi George.
+=HND|Tegucigalpa
+A Un pays de montagnes et de ruines mayas.
+E 426|Fondation de la dynastie maya de Copán.
+E 1821|Indépendance vis-à-vis de l'Espagne.
+E 1969|« Guerre du football » contre le Salvador.
+E 1998|L'ouragan Mitch fait des milliers de morts.
+H Lempira (vers 1499-1537)|Chef lenca, dont la monnaie porte le nom.
+H Francisco Morazán (1792-1842)|Champion de l'union centraméricaine.
+I L'expression « république bananière » a été inventée à son sujet.
+I Des matchs de football ont précipité sa guerre de cent heures contre un voisin.
+I Un « phénomène de pluie de poissons » y est fêté.
+I Son nom signifierait « profondeurs ».
+M Au centre de l'isthme, face aux Caraïbes, au-dessus du Nicaragua.
+K TEGUCIGALPA : « t'es gucci, Galpa » : la capitale au nom le plus chic.
+=HTI|Port-au-Prince
+A La première république noire du monde.
+E 1791|Les esclaves de Saint-Domingue se soulèvent.
+E 1804|Indépendance après la victoire sur les troupes de Napoléon.
+E 1825|La France impose une énorme indemnité.
+E 2010|Un séisme fait plus de 200 000 morts.
+H Toussaint Louverture (1743-1803)|Chef de la révolution, mort prisonnier en France.
+H Jean-Jacques Dessalines (1758-1806)|Il proclama l'indépendance.
+H François Duvalier (1907-1971)|Dictateur, « Papa Doc ».
+I Une armée d'anciens esclaves y a vaincu les troupes de Napoléon.
+I Il a payé une « dette » à ses anciens maîtres jusqu'au XXe siècle.
+I Le mot « zombie » s'est répandu depuis son folklore.
+I C'est le seul État indépendant francophone des Antilles.
+M La pince de crabe à gauche d'Hispaniola.
+K PORT-AU-PRINCE : le prince gare son bateau dans la pince.
+=JAM|Kingston
+A L'île du reggae et des sprinteurs.
+E 1655|Les Anglais prennent l'île aux Espagnols.
+E 1692|Un séisme engloutit Port Royal, repaire de pirates.
+E 1962|Indépendance.
+E 1976|Bob Marley échappe à une tentative d'assassinat.
+H Bob Marley (1945-1981)|Légende du reggae.
+H Marcus Garvey (1887-1940)|Penseur panafricaniste.
+H Usain Bolt (né en 1986)|Homme le plus rapide de l'histoire.
+I Son drapeau ne contient ni rouge, ni blanc, ni bleu.
+I Le créateur de James Bond y a écrit ses romans.
+I Son équipe de bobsleigh a inspiré un film.
+I Reggae, rastas et Usain Bolt.
+M L'île posée sous le ventre du crocodile cubain.
+K KINGSTON : la ville du roi (« king ») du reggae.
+=KNA|Basseterre
+A Le plus petit pays des Amériques.
+E 1623|Première colonie anglaise durable des Caraïbes.
+E 1983|Indépendance.
+E 1998|Niévès manque de peu de faire sécession.
+H Robert Bradshaw (1916-1978)|Chef syndical et politique.
+H Alexander Hamilton (vers 1755-1804)|Père fondateur des États-Unis, né à Niévès.
+I Un père fondateur des États-Unis, héros d'une comédie musicale, y est né.
+I Il vend sa citoyenneté depuis 1984, pionnier en la matière.
+I C'est le plus petit État souverain du continent américain.
+I Il réunit un saint patron des voyageurs et une île « des neiges ».
+M La première des petites îles indépendantes en descendant l'arc.
+K BASSETERRE : saint Christophe pose enfin le pied à terre.
+=LCA|Castries
+A Une île verte aux deux pics volcaniques.
+E 1650|Les Français s'installent, au milieu du siècle.
+E 1814|Elle devient définitivement britannique après de multiples changements.
+E 1979|Indépendance.
+H Arthur Lewis (1915-1991)|Prix Nobel d'économie.
+H Derek Walcott (1930-2017)|Prix Nobel de littérature.
+I Deux prix Nobel pour moins de 200 000 habitants.
+I Elle a changé quatorze fois de mains entre Français et Anglais.
+I Deux pics jumeaux y plongent dans la mer.
+I Elle est l'un des rares pays à porter le nom d'une femme.
+M Juste sous la Martinique. En descendant l'arc : Lucie, Vincent, Grenade, « La Vague Gronde ».
+K CASTRIES : le marquis de « Castries » offre ses deux Pitons à Lucie.
+=MEX|Mexico
+A Terre des Aztèques et des Mayas.
+E 1325|Les Aztèques fondent Tenochtitlan.
+E 1521|Hernán Cortés prend la ville.
+E 1848|Perte de près de la moitié du territoire au profit des États-Unis.
+E 1910|Début de la révolution.
+H Moctezuma II (vers 1466-1520)|Souverain aztèque face à Cortés.
+H Benito Juárez (1806-1872)|Président zapotèque et réformateur.
+H Frida Kahlo (1907-1954)|Peintre.
+I Sa capitale s'enfonce dans un ancien lac.
+I L'astéroïde qui a tué les dinosaures est tombé chez lui.
+I Les mots « chocolat » et « tomate » viennent de la langue de ses Aztèques.
+I Un aigle dévore un serpent sur son drapeau.
+M L'entonnoir sous les États-Unis.
+K MEXICO : le pays, avec un « o » final.
+=NIC|Managua
+A Le pays des lacs et des volcans.
+E 1821|Indépendance vis-à-vis de l'Espagne.
+E 1937|Début de la dynastie Somoza.
+E 1972|Un séisme détruit Managua.
+E 1979|Victoire de la révolution sandiniste.
+H Augusto Sandino (1895-1934)|Chef de la guérilla contre l'occupation américaine.
+H Rubén Darío (1867-1916)|Poète fondateur du modernisme.
+H Daniel Ortega (né en 1945)|Révolutionnaire devenu autocrate.
+I Des requins remontent jusqu'à son grand lac d'eau douce.
+I On y surfe sur les pentes d'un volcan.
+I Un scandale américain, l'Irangate, portait sur ses « Contras ».
+I C'est le plus grand pays d'Amérique centrale.
+M Le gros triangle entre Honduras et Costa Rica.
+K MANAGUA : « agua », l'eau du grand lac.
+=PAN|Panama
+A Un isthme et un canal entre deux océans.
+E 1513|Balboa atteint le Pacifique.
+E 1903|Séparation d'avec la Colombie, soutenue par Washington.
+E 1914|Ouverture du canal.
+E 1999|Les États-Unis rendent le canal.
+H Vasco Núñez de Balboa (vers 1475-1519)|Premier Européen à voir le Pacifique depuis l'Amérique.
+H Omar Torrijos (1929-1981)|Il négocia le retour du canal.
+H Ferdinand de Lesseps (1805-1894)|Son premier chantier y échoua.
+I On peut y voir le soleil se lever sur le Pacifique et se coucher sur l'Atlantique.
+I La plus longue route du monde s'y interrompt dans la jungle.
+I Un chapeau porte son nom à tort.
+I Des navires y montent et descendent des écluses.
+M Le S couché qui relie les deux Amériques.
+K PANAMA (ville) : même nom que le pays.
+=PER|Lima
+A Le berceau de l'Empire inca.
+E 1438|Pachacutec lance l'expansion inca.
+E 1532|Pizarro capture l'empereur Atahualpa.
+E 1821|San Martín proclame l'indépendance.
+E 1980|Début du conflit avec le Sentier lumineux.
+H Pachacutec (vers 1408-1471)|Bâtisseur de l'empire et du Machu Picchu.
+H Túpac Amaru II (1738-1781)|Chef d'une grande révolte.
+H Mario Vargas Llosa (1936-2025)|Prix Nobel de littérature.
+I On y cultive des milliers de variétés de pomme de terre.
+I Des dessins géants ne s'y voient bien que du ciel.
+I L'ours Paddington en vient.
+I Le Machu Picchu y est perché.
+M Le gros pays du Pacifique, au-dessus du Chili.
+K LIMA : le lama du Pérou, à une lettre près.
+=PRY|Asuncion
+A Un pays enclavé, bilingue espagnol-guarani.
+E 1609|Les jésuites y créent leurs premières missions.
+E 1811|Indépendance.
+E 1864|La guerre de la Triple Alliance tue une grande partie de la population.
+E 1954|Stroessner s'empare du pouvoir pour trente-cinq ans.
+H José Gaspar Rodríguez de Francia (1766-1840)|Dictateur qui isola le pays.
+H Francisco Solano López (1827-1870)|Président mort au combat.
+H Augusto Roa Bastos (1917-2005)|Romancier.
+I Les deux faces de son drapeau sont différentes.
+I Une langue amérindienne y est parlée par la grande majorité, quelle que soit l'origine.
+I Il a perdu une part immense de sa population dans une guerre contre trois voisins.
+I Le barrage d'Itaipu fournit plus des trois quarts de son électricité.
+M Le cœur enclavé, entre Brésil et Argentine. PARaguay = PARmi les terres.
+K ASUNCION : l'« Assomption » de Marie.
+=SLV|San Salvador
+A Le plus petit pays d'Amérique continentale.
+E 1821|Indépendance vis-à-vis de l'Espagne.
+E 1932|La Matanza : massacre de paysans.
+E 1980|Assassinat de Mgr Romero et guerre civile.
+E 2021|Le bitcoin devient monnaie légale.
+H Óscar Romero (1917-1980)|Archevêque assassiné, canonisé.
+H Farabundo Martí (1893-1932)|Chef révolutionnaire.
+H Nayib Bukele (né en 1981)|Président de la guerre contre les gangs.
+I En 2021, il fut le premier pays du monde à adopter une cryptomonnaie officielle.
+I La « Pompéi des Amériques » y dort sous la cendre.
+I Sa gigantesque prison pour gangs a fait le tour du monde.
+I Il porte un titre donné au Christ.
+M Le seul d'Amérique centrale sans côte caraïbe : le Salvador a peur des pirates.
+K SAN SALVADOR : ajoute « San » au pays.
+=SUR|Paramaribo
+A Une ancienne colonie néerlandaise couverte de forêt.
+E 1667|Les Pays-Bas l'échangent contre New York.
+E 1975|Indépendance.
+E 1982|Les militaires exécutent quinze opposants.
+H Desi Bouterse (1945-2024)|Putschiste, président puis condamné.
+H Boni (vers 1730-1793)|Chef d'esclaves marrons.
+I Il a été échangé contre Manhattan.
+I C'est le pays le plus boisé du monde.
+I Une mosquée et une synagogue y sont voisines.
+I On y parle néerlandais, en pleine Amérique du Sud.
+M Le milieu des trois Guyanes.
+K PARAMARIBO : un « para » se « marie », tout « beau », au-dessus de la forêt.
+=TTO|Port-d'Espagne
+A L'île du steelpan et du carnaval.
+E 1498|Colomb la nomme d'après trois collines.
+E 1797|Les Britanniques prennent Trinité.
+E 1962|Indépendance.
+H Eric Williams (1911-1981)|Premier ministre et historien.
+H V. S. Naipaul (1932-2018)|Prix Nobel de littérature.
+I Un instrument y a été créé avec des bidons de pétrole.
+I Un lac d'asphalte naturel y fournit des routes du monde entier.
+I La danse du limbo en vient.
+I Colomb l'a baptisée en voyant trois collines.
+M La dernière au sud, presque collée au Venezuela.
+K PORT-D'ESPAGNE : un port espagnol… où l'on parle anglais.
+=URY|Montevideo
+A Un petit pays paisible et progressiste.
+E 1828|Indépendance, entre Brésil et Argentine.
+E 1930|Première Coupe du monde de football, à domicile, et victoire.
+E 1973|Dictature militaire.
+E 2013|Légalisation complète du cannabis.
+H José Artigas (1764-1850)|Père de la patrie.
+H José Mujica (1935-2025)|Le « président le plus pauvre du monde ».
+I Son hymne est l'un des plus longs du monde.
+I Un de ses présidents roulait en vieille Coccinelle et donnait son salaire.
+I Il a été le premier champion du monde de football.
+I Il compte plus de trois bovins par habitant.
+M Le coin sur l'Atlantique, sous le Brésil. URuguay : au boRd de l'eau ; PARaguay : PARmi les terres.
+K MONTEVIDEO : une « vidéo » du Mondial 1930.
+=USA|Washington
+A Cinquante États et la première économie du monde.
+E 1776|Déclaration d'indépendance.
+E 1861|La guerre de Sécession éclate et mène à l'abolition de l'esclavage.
+E 1929|Le krach de Wall Street ouvre la Grande Dépression.
+E 1969|Les premiers hommes marchent sur la Lune.
+H George Washington (1732-1799)|Premier président.
+H Abraham Lincoln (1809-1865)|Président de l'abolition.
+H Martin Luther King (1929-1968)|Meneur des droits civiques.
+I Aucune langue n'y a été officielle au niveau fédéral avant 2025.
+I Il a acheté un territoire à la Russie pour 7,2 millions de dollars.
+I Un président y a été élu quatre fois.
+I Des hommes de ce pays ont marché sur la Lune.
+M Entre Canada et Mexique, plus l'Alaska.
+K WASHINGTON : le premier président. Pas New York !
+=VCT|Kingstown
+A Une île volcanique et un collier d'îlots de rêve.
+E 1719|Premiers colons français.
+E 1797|Les Britanniques déportent les Garifunas.
+E 1979|Indépendance.
+E 2021|Éruption de la Soufrière.
+H Joseph Chatoyer (mort en 1795)|Chef garifuna, héros national.
+H Ralph Gonsalves (né en 1946)|Premier ministre pendant plus de vingt ans.
+I Trois losanges verts forment un V sur son drapeau.
+I Pirates des Caraïbes y a été tourné.
+I Son volcan a chassé des milliers d'habitants en 2021.
+I Un collier de petites îles, dont Moustique, la prolonge au sud.
+M Entre Sainte-Lucie et Grenade : le V de « La Vague Gronde » (Lucie, Vincent, Grenade).
+K KINGSTOWN : avec un W, comme deux V de VINCENT ; KINGSTON est en Jamaïque.
+=VEN|Caracas
+A Les plus grandes réserves de pétrole du monde.
+E 1498|Colomb atteint le continent.
+E 1811|Première déclaration d'indépendance.
+E 1999|Hugo Chávez devient président.
+E 2010|Début d'une crise qui poussera des millions d'habitants à partir.
+H Simón Bolívar (1783-1830)|El Libertador, né à Caracas.
+H Francisco de Miranda (1750-1816)|Précurseur de l'indépendance, présent aussi à Valmy.
+H Hugo Chávez (1954-2013)|Président de la « révolution bolivarienne ».
+I Le nom d'un de ses héros est gravé sur l'Arc de triomphe.
+I Des éclairs presque permanents frappent l'un de ses lacs.
+I La plus haute cascade du monde y tombe.
+I Il s'appellerait « petite Venise ».
+M Au sommet du continent, face aux Caraïbes.
+K CARACAS : la « carcasse » d'une voiture qui a bu tout le pétrole.

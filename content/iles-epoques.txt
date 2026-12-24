@@ -1,0 +1,117 @@
+# Îles absentes de la source historique : à qui étaient-elles, et quand ?
+# PAYS ACTUEL[/province,province][ (ouest,sud,est,nord)]|début-fin nom@PUISSANCE|…
+# Sans nom, l'île se fond dans le territoire de la puissance. Sans @, elle est indépendante. Fin vide : jusqu'à aujourd'hui.
+# Sans période adaptée, l'île reste grise (inhabitée, disputée ou mal connue). Les puissances sont définies dans scripts/iles.mjs.
+PRT/Azores|1439- @PT
+PRT/Madeira|1420- @PT
+CPV|1462-1974 Cap-Vert@PT|1975- Cap-Vert
+STP|1485-1974 Sao Tomé-et-Principe@PT|1975- Sao Tomé-et-Principe
+GNB/Bolama|1879-1973 Guinée portugaise@PT|1974- Guinée-Bissau
+MAC|1557-1998 Macao@PT
+ESP/Baleares|1287-1515 @AR|1516- @ES
+GNQ/Annobón,Bioko Sur,Bioko Norte|1494-1777 @PT|1778-1967 Guinée espagnole@ES|1968- Guinée équatoriale
+CUB/Isla de la Juventud|1511-1897 @CU|1902- @CU
+FRA/La Réunion|1665- La Réunion@FR
+FRA/Mayotte|1843- Mayotte@FR
+FRA/Guadeloupe|1635- Guadeloupe@FR
+FRA/Martinique|1635- Martinique@FR
+BLM|1648-1783 Saint-Barthélemy@FR
+MAF|1648- Saint-Martin@FR
+SPM|1763-1792 Saint-Pierre-et-Miquelon@FR|1816- Saint-Pierre-et-Miquelon@FR
+ATF|1893- Terres australes françaises@FR
+NCL|1853- Nouvelle-Calédonie@FR
+WLF|1888- Wallis-et-Futuna@FR
+PYF/Windward Islands,Tuamotu-Gambier,Marquesas Islands|1842-1956 Établissements français d'Océanie@FR|1957- Polynésie française@FR
+PYF/Leeward Islands,Austral Islands|1900-1956 Établissements français d'Océanie@FR|1957- Polynésie française@FR
+COM|1500-1885 Sultanats des Comores|1886-1974 Comores@FR|1975- Comores
+MUS/Moka|1638-1709 Maurice@NL
+MUS|1715-1809 Isle de France (Maurice)@FR|1811-1967 Maurice@GB|1968- Maurice
+SYC|1756-1810 Seychelles@FR|1814-1975 Seychelles@GB|1976- Seychelles
+IOT|1814-1964 Chagos@GB|1965- Territoire britannique de l'océan Indien@GB
+SHN/Saint Helena|1659- Sainte-Hélène@GB
+SHN/Ascension,Tristan da Cunha|1816- Sainte-Hélène@GB
+FLK|1767-1810 Îles Malouines@ES|1833- Îles Malouines@GB
+SGS|1908- Géorgie du Sud@GB
+PCN|1838- Îles Pitcairn@GB
+BMU|1612- Bermudes@GB
+CYM|1670- Îles Caïmans@GB
+BHS|1718-1972 Bahamas@GB|1973- Bahamas
+VGB|1672- Îles Vierges britanniques@GB
+AIA|1650- Anguilla@GB
+ATG|1632-1980 Antigua-et-Barbuda@GB|1981- Antigua-et-Barbuda
+MSR|1632- Montserrat@GB
+BRB|1627-1965 Barbade@GB|1966- Barbade
+GRD|1650-1762 Grenade@FR|1783-1973 Grenade@GB|1974- Grenade
+TTO/Eastern Tobago,Western Tobago|1763-1782 Tobago@GB|1783-1802 Tobago@FR|1814-1961 Tobago@GB|1962- Trinité-et-Tobago
+VIR/Saint Thomas,Saint John|1672-1916 Antilles danoises@DK|1917- Îles Vierges des États-Unis@US
+VIR/Saint Croix|1733-1916 Antilles danoises@DK|1917- Îles Vierges des États-Unis@US
+ABW|1636- Aruba@NL
+CUW|1634- Curaçao@NL
+NLD/Bonaire,St. Eustatius,Saba|1636- Antilles néerlandaises@NL
+COL/San Andrés y Providencia|1641-1821 @ES|1822- @=Colombie
+HND/Islas de la Bahía|1650-1821 @ES|1861- @=Honduras
+VEN/Dependencias Federales|1530-1810 @ES|1830- @=Venezuela
+ECU/Galápagos|1832- @=Équateur
+IMN|1399- Île de Man@GB
+GGY|1259- Îles Anglo-Normandes@GB
+JEY|1259- Îles Anglo-Normandes@GB
+GBR/Eilean Siar|1098-1265 @NO|1266-1706 @SC|1707- @GB
+GBR/Orkney,Shetland Islands|900-1467 @NO|1472-1706 @SC|1707- @GB
+GBR/Anglesey|1284- @GB
+FRO|1035-1379 Îles Féroé@NO|1380- Îles Féroé@DK
+ISL|1262-1379 Islande@NO|1380-1917 Islande@DK|1918- Islande
+ALD|1809-1916 @FI|1917- @=Finlande
+SWE/Gotland|1361-1644 @DK|1645- @SE
+EST/Saare,Hiiu|1721-1917 @RU|1918-1939 @=Estonie|1940-1990 @RU|1991- @=Estonie
+NOR/Svalbard|1925- Svalbard@NO
+NOR/Bouvet Island|1928- @NO
+RUS/Arkhangel'sk|1700- @RU
+RUS/Sakha (Yakutia),Krasnoyarsk,Chukchi Autonomous Okrug|1926- @RU
+CAN/Prince Edward Island,Québec|1763-1866 @GB|1873- @CA
+CAN/Nunavut|1880- @CA
+GRC/Notio Aigaio (26.2,34,30,38)|1566-1911 @OT|1912-1946 Dodécanèse@IT|1947- @GR
+GRC/Notio Aigaio (23,34,26.2,38)|1566-1829 @OT|1830- @GR
+GRC/Voreio Aigaio|1566-1911 @OT|1913- @GR
+GRC/Kriti|1204-1668 @VE|1669-1897 @OT|1913- @GR
+GRC/Ionioi Nisoi|1386-1796 @VE|1815-1863 Îles Ioniennes@GB|1864- @GR
+MLT|1530-1797 Ordre de Malte|1814-1963 Malte@GB|1964- Malte
+BHR|1861-1970 Bahreïn@GB|1971- Bahreïn
+TZA/Zanzibar South and Central,Zanzibar West,Kaskazini-Unguja,Kusini-Pemba,Kaskazini-Pemba|1698-1855 Zanzibar@OM|1856-1889 Sultanat de Zanzibar|1890-1963 Zanzibar@GB|1964- Tanzanie
+MDV|1153-1557 Sultanat des Maldives|1574-1886 Sultanat des Maldives|1887-1964 Maldives@GB|1965- Maldives
+IND/Andaman and Nicobar|1858-1946 Îles Andaman-et-Nicobar@GB|1947- @=Inde
+IND/Lakshadweep|1947- @=Inde
+IOA|1888-1957 Île Christmas et îles Cocos@GB|1958- Île Christmas et îles Cocos@AU
+IDN/Kepulauan Riau|1824-1949 Indes néerlandaises@NL|1950- @=Indonésie
+PHL/Sulu,Tawi-Tawi,Basilan|1457-1875 Sultanat de Sulu|1878-1897 Philippines@ES|1899-1945 Philippines@US|1946- Philippines
+PHL|1571-1897 Philippines@ES|1899-1945 Philippines@US|1946- Philippines
+TWN/Penghu|1683-1894 @CN
+TWN|1800-1894 @CN|1895-1944 @JP|1945-1948 @CN|1949- @=Taïwan
+JPN/Okinawa|1429-1878 Royaume de Ryūkyū|1879-1944 @JP|1945-1971 Okinawa@US|1972- @JP
+GUM|1668-1897 Îles Mariannes@ES|1899- Guam@US
+MNP|1668-1898 Îles Mariannes@ES|1899-1914 Îles Mariannes@DE|1919-1944 Îles Mariannes@JP|1945- Îles Mariannes du Nord@US
+FSM|1885-1898 Îles Carolines@ES|1899-1914 Îles Carolines@DE|1919-1944 Îles Carolines@JP|1945-1985 Micronésie@US|1986- Micronésie
+PLW|1885-1898 Palaos@ES|1899-1914 Palaos@DE|1919-1944 Palaos@JP|1945-1993 Palaos@US|1994- Palaos
+MHL|1885-1914 Îles Marshall@DE|1919-1944 Îles Marshall@JP|1945-1985 Îles Marshall@US|1986- Îles Marshall
+NRU|1888-1914 Nauru@DE|1920-1967 Nauru@AU|1968- Nauru
+KIR|1892-1978 Îles Gilbert@GB|1979- Kiribati
+TUV|1892-1977 Îles Ellice@GB|1978- Tuvalu
+SLB|1899-1977 Îles Salomon@GB|1978- Îles Salomon
+VUT|1906-1979 Nouvelles-Hébrides@=Royaume-Uni et France|1980- Vanuatu
+FJI/Rotuma|1881-1969 Fidji@GB|1970- Fidji
+PNG/New Ireland,Manus,North Solomons|1886-1914 @GN|1920-1974 @GP|1975- Papouasie-Nouvelle-Guinée
+NFK|1825-1913 Île Norfolk@GB|1914- Île Norfolk@AU
+AUS/Tasmania|1803-1855 Terre de Van Diemen@GB|1856-1900 Tasmanie@GB|1901- @AU
+AUS/South Australia,Lord Howe Island,Macquarie Island|1901- @AU
+HMD|1947- Îles Heard-et-MacDonald@AU
+NZL/Chatham Islands Territory,Auckland Islands,Campbell Islands,Antipodes Islands,Kermadec Islands,The Snares|1907- @NZ
+COK|1888-1900 Îles Cook@GB|1901- Îles Cook@NZ
+NIU|1901- Niue@NZ
+TKL|1926- Tokelau@NZ
+FRA/Corse-du-Sud,Haute-Corse|1769- @FR
+ITA/Oristrano,Carbonia-Iglesias,Sassari,Olbia-Tempio,Cagliari,Nuoro,Medio Campidano,Ogliastra|1720-1860 @=Royaume de Sardaigne
+GRC/Stereá Elláda,Attiki,Peloponnisos,Thessalia|1830- @GR
+GBR/Argyll and Bute,Highland|1266-1706 @SC|1707- @GB
+GBR/Isle of Wight|1293- @GB
+JPN/Kagoshima,Nagasaki|1603- @JP
+CHN/Hainan|1368- @CN
+POL/Lower Silesian|1742-1918 @=Prusse

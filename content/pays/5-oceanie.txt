@@ -1,0 +1,195 @@
+=AUS|Canberra
+A Un pays-continent aux animaux uniques.
+E -65000|Arrivée des ancêtres des Aborigènes, il y a environ 65 000 ans.
+E 1788|Première colonie pénitentiaire britannique.
+E 1901|Fédération des colonies.
+E 1967|Les Aborigènes sont enfin comptés dans la population.
+H James Cook (1728-1779)|Il revendiqua la côte est pour la Couronne.
+H Eddie Mabo (1936-1992)|Il fit reconnaître les droits fonciers autochtones.
+H Ned Kelly (1854-1880)|Hors-la-loi en armure.
+I Il a perdu une « guerre » contre des oiseaux en 1932.
+I La plus grande structure vivante du monde borde sa côte.
+I Il compte plus de kangourous que d'habitants.
+I C'est à la fois un pays et presque un continent.
+M L'immense île au sud-est de l'Asie.
+K CANBERRA : le compromis entre Sydney et Melbourne. Le « cancre verra » : ce n'est pas Sydney !
+=FJI|Suva
+A Plus de 300 îles, reines du rugby à sept.
+E 1874|Colonie britannique.
+E 1970|Indépendance.
+E 1987|Premier d'une série de coups d'État.
+E 2016|Première médaille olympique, en or, au rugby à sept.
+H Seru Epenisa Cakobau (1815-1883)|Roi unificateur.
+H Kamisese Mara (1920-2004)|Père de la nation.
+I Son tout premier titre olympique est venu du rugby.
+I Une marque d'eau minérale porte son nom.
+I Le 180e méridien traverse ses îles.
+I Son drapeau bleu clair garde l'Union Jack.
+M À mi-chemin entre Vanuatu et Tonga : le F de « Va Faire un Tour » (Vanuatu, Fidji, Tonga).
+K SUVA : « Ça va ? » Très bien : plage et rugby.
+=FSM|Palikir
+A Quatre États et 600 îles dispersées.
+E 1899|L'Espagne vend les îles à l'Allemagne.
+E 1914|Occupation japonaise.
+E 1986|Indépendance, en libre association avec les États-Unis.
+H Tosiwo Nakayama (1931-2007)|Premier président.
+H Isokelekel (légendaire)|Conquérant de Nan Madol.
+I Des roues de pierre géantes y servent de monnaie.
+I Nan Madol, cité sur des îlots de basalte, y est surnommée la Venise du Pacifique.
+I Une flotte japonaise coulée y attire les plongeurs.
+I Son nom veut dire « petites îles ».
+M La longue rangée d'îles au nord de la Papouasie.
+K PALIKIR : « pâle kir » sous les cocotiers.
+=KIR|Tarawa-Sud
+A Un pays étalé sur les quatre hémisphères.
+E 1892|Protectorat britannique des îles Gilbert.
+E 1943|Bataille de Tarawa entre Américains et Japonais.
+E 1979|Indépendance.
+E 1995|Déplacement de la ligne de changement de date.
+H Ieremia Tabai (né en 1949)|Premier président.
+H Anote Tong (né en 1952)|Président, voix des pays menacés par la mer.
+I C'est le seul pays présent dans les quatre hémisphères.
+I Il entre le premier dans la nouvelle année.
+I Il a acheté des terres aux Fidji face à la montée des eaux.
+I Son nom est la prononciation locale de « Gilberts » et finit par un son inattendu.
+M Des miettes sur l'équateur, au centre du Pacifique.
+K TARAWA : « ta raie, ouah ! » dans le lagon.
+=MHL|Majuro
+A Des atolls marqués par les essais nucléaires.
+E 1885|Protectorat allemand.
+E 1946|Début des essais nucléaires américains à Bikini.
+E 1986|Indépendance, en libre association avec les États-Unis.
+H Amata Kabua (1928-1996)|Premier président.
+H Kathy Jetñil-Kijiner (née vers 1987)|Poétesse du climat.
+I Un maillot de bain doit son nom à l'un de ses atolls.
+I Ses navigateurs lisaient les vagues sur des cartes de bâtonnets.
+I 67 explosions nucléaires y ont eu lieu.
+I Il porte le nom d'un capitaine britannique du XVIIIe siècle.
+M À droite de la Micronésie, au-dessus de Kiribati.
+K MAJURO : la « majorette » en bikini.
+=NRU|Yaren
+A La plus petite république du monde.
+E 1888|Annexion allemande.
+E 1906|Début de l'exploitation du phosphate.
+E 1968|Indépendance.
+E 2001|Ouverture d'un centre australien pour migrants.
+H Hammer DeRoburt (1922-1992)|Premier président.
+H Marcus Stephen (né en 1969)|Haltérophile devenu président.
+I Il n'a pas de capitale officielle.
+I Il fut l'un des pays les plus riches par habitant grâce aux fientes d'oiseaux.
+I On en fait le tour en voiture en moins d'une demi-heure.
+I Son nom se lit presque pareil à l'envers.
+M Un point seul, juste sous l'équateur, à l'ouest de Kiribati.
+K YAREN : « y a rien » d'autre que ce district (pas de capitale officielle).
+=NZL|Wellington
+A Deux grandes îles, les Maoris et les All Blacks.
+E 1300|Arrivée des Polynésiens, vers cette époque.
+E 1840|Traité de Waitangi entre Maoris et Britanniques.
+E 1893|Premier pays à accorder le vote à toutes les femmes.
+E 1987|Le pays se déclare zone sans nucléaire.
+H Kate Sheppard (vers 1848-1934)|Meneuse du vote des femmes.
+H Edmund Hillary (1919-2008)|Premier vainqueur de l'Everest.
+H Ernest Rutherford (1871-1937)|Père de la physique nucléaire.
+I Les femmes y votent depuis 1893.
+I Il ne comptait aucun mammifère terrestre à part des chauves-souris.
+I Une danse guerrière précède ses matchs.
+I Le Seigneur des anneaux y a été filmé.
+M Une botte à l'envers au sud-est de l'Australie.
+K WELLINGTON : en bottes « Wellington » dans le pays en forme de botte.
+=PLW|Ngerulmud
+A Un paradis de plongée dans l'ouest du Pacifique.
+E 1885|Souveraineté espagnole.
+E 1944|Bataille de Peleliu.
+E 1994|Indépendance.
+E 2009|Premier sanctuaire de requins du monde.
+H Haruo Remeliik (1933-1985)|Premier président, assassiné.
+H Tommy Remengesau (né en 1956)|Président défenseur de l'océan.
+I Un lac y est rempli de méduses presque inoffensives.
+I Les visiteurs y signent une promesse écologique dans leur passeport.
+I Un disque jaune décentré sur fond bleu forme son drapeau.
+I Sa capitale est l'une des moins peuplées du monde.
+M Le plus à l'ouest de ces archipels, à droite des Philippines.
+K NGERULMUD : le nom imprononçable. « N'gère l'mud » : gère la boue !
+=PNG|Port Moresby
+A Le pays aux 800 langues.
+E 1884|Partage entre Allemands et Britanniques.
+E 1942|Combats de la piste Kokoda.
+E 1975|Indépendance vis-à-vis de l'Australie.
+E 2019|Bougainville vote massivement pour l'indépendance.
+H Michael Somare (1936-2021)|Père de la nation.
+I Plus de 800 langues y sont parlées, un record.
+I Un oiseau de paradis orne son drapeau.
+I L'agriculture y est apparue il y a environ 9 000 ans.
+I Il partage la deuxième plus grande île du monde avec l'Indonésie.
+M La moitié est de la grande île en forme d'oiseau, au-dessus de l'Australie.
+K PORT MORESBY : le « port » où « mord » le « baby » crocodile.
+=SLB|Honiara
+A Un archipel marqué par la bataille de Guadalcanal.
+E 1568|Mendaña baptise les îles en pensant au roi Salomon.
+E 1942|Bataille de Guadalcanal.
+E 1978|Indépendance.
+E 2003|Une force menée par l'Australie rétablit l'ordre.
+H Peter Kenilorea (1943-2016)|Premier chef du gouvernement.
+H Jacob Vouza (vers 1892-1984)|Héros de la Seconde Guerre mondiale.
+I Des habitants à la peau noire y ont naturellement les cheveux blonds.
+I John F. Kennedy y a survécu à un naufrage.
+I Une bataille décisive de la guerre du Pacifique s'y est tenue.
+I Il porte le nom d'un roi biblique à la grande sagesse.
+M Une double chaîne d'îles à droite de la Papouasie.
+K HONIARA : du miel (« honey ») pour le roi Salomon.
+=TON|Nuku'alofa
+A Le dernier royaume du Pacifique.
+E 950|Naissance de la lignée des Tu'i Tonga, vers cette date.
+E 1845|George Tupou Ier unifie les îles.
+E 1970|Fin du protectorat britannique.
+E 2022|Une éruption sous-marine gigantesque l'isole du monde.
+H George Tupou Ier (1797-1893)|Fondateur du royaume moderne.
+H Salote Tupou III (1900-1965)|Reine très aimée.
+I C'est la seule monarchie du Pacifique jamais vraiment colonisée.
+I Un porte-drapeau torse nu et huilé l'a rendu célèbre aux Jeux.
+I L'éruption de 2022 y a envoyé des cendres jusque dans la mésosphère.
+I Les Britanniques l'appelaient « îles des Amis ».
+M À droite des Fidji, juste sous les Samoa : le T de « Va Faire un Tour » (Vanuatu, Fidji, Tonga).
+K NUKU'ALOFA : « nuque, alofa » : « alofa » veut dire amour.
+=TUV|Funafuti
+A L'un des pays les moins peuplés du monde, menacé par la mer.
+E 1892|Protectorat britannique, sous le nom d'îles Ellice.
+E 1975|Séparation d'avec les îles Gilbert.
+E 1978|Indépendance.
+E 2023|Accord avec l'Australie pour accueillir ses habitants.
+H Toaripi Lauti (1928-2014)|Premier chef du gouvernement.
+H Simon Kofe (né en 1984)|Ministre qui parla à l'ONU les pieds dans l'eau.
+I Son domaine internet lui rapporte une fortune.
+I Un ministre y a prononcé un discours avec de l'eau jusqu'aux genoux.
+I Il veut se recréer en version numérique.
+I Il formait les îles Ellice.
+M Entre Kiribati et Fidji.
+K FUNAFUTI : du « fun » et du « foot » sur la piste d'atterrissage.
+=VUT|Port-Vila
+A Quatre-vingts îles volcaniques jadis franco-britanniques.
+E 1606|Queirós croit y découvrir le continent austral.
+E 1906|Condominium franco-britannique des Nouvelles-Hébrides.
+E 1980|Indépendance.
+E 2015|Le cyclone Pam dévaste le pays.
+H Walter Lini (1942-1999)|Père de l'indépendance.
+H Roi Mata (XIIIe ou XVIe siècle)|Chef légendaire pacificateur.
+I Le saut du Gol y est l'ancêtre du saut à l'élastique.
+I Un village y a vénéré le prince Philip.
+I On y poste du courrier sous l'eau.
+I France et Royaume-Uni l'ont gouverné ensemble.
+M Un Y d'îles juste au-dessus de la Nouvelle-Calédonie. D'ouest en est : Vanuatu, Fidji, Tonga, « Va Faire un Tour ».
+K PORT-VILA : la « villa » au bord du port.
+=WSM|Apia
+A Le cœur de la Polynésie.
+E 1899|L'archipel est partagé entre Allemagne et États-Unis.
+E 1918|La grippe espagnole tue plus d'un cinquième de la population.
+E 1962|Première indépendance d'un pays insulaire du Pacifique.
+E 2011|Le pays saute un jour en changeant de fuseau.
+H Tupua Tamasese Lealofi III (1901-1929)|Chef du mouvement non violent Mau.
+H Robert Louis Stevenson (1850-1894)|L'auteur de L'Île au trésor y est enterré.
+I Il n'a jamais connu le 30 décembre 2011.
+I L'auteur de L'Île au trésor y repose.
+I En 2009, on y est passé de la conduite à droite à la conduite à gauche.
+I Une partie voisine de l'archipel est américaine.
+M Deux îles au-dessus de Tonga, au nord-est des Fidji.
+K APIA : « happy, ah ! » d'avoir sauté un jour.

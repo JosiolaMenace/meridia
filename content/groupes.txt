@@ -1,0 +1,114 @@
+# id|nom|niveau|rotation|ordre des pays
+# H histoire (les MAJUSCULES entre * * correspondent aux pays, dans l'ordre)
+=grandes-antilles|Les Grandes Antilles|Caraïbes|CUB JAM HTI DOM BHS
+T Le crocodile et le crabe
+H Un crocodile (*Cuba*) dort sous la Floride. Sous son ventre, une petite radio joue du reggae (*Jamaïque*). Devant son museau, un crabe tend sa pince (*Haïti*) ; son dos rebondi est la plage voisine (*République dominicaine*). Au-dessus, des bulles s'échappent vers Miami (*Bahamas*).
+A Cuba au nord-ouest, Hispaniola à l'est, la Jamaïque dessous, les Bahamas dessus.
+=petites-antilles|Les Petites Antilles|Caraïbes|KNA ATG DMA LCA VCT BRB GRD TTO
+T Christophe descend l'escalier
+H Saint *Christophe* descend l'arc du nord au sud. Il croise Antoinette (*Antigua*), qui lui dit : « C'est *dimanche* ! » (Dominique). Il allume une *lumière* (Sainte-Lucie), boit un verre de *vin* (Saint-Vincent), se fait couper la *barbe* à l'écart, à l'est (Barbade), croque une *grenade* et compte jusqu'à *trois* (Trinité).
+A Phrase éclair : « Chris Antique Dit : Lucie Vint, Barbue, Goûter Trois mangues. » Les îles françaises s'intercalent : la Guadeloupe avant la Dominique, la Martinique après.
+=amerique-centrale|L'Amérique centrale|Amériques|MEX BLZ GTM SLV HND NIC CRI PAN
+T Le toboggan
+H En haut du toboggan, un *mariachi* (Mexique) sonne la *cloche* (Belize, « bell »). Un *gars te mate* (Guatemala). « *Sauve* qui peut ! » (Salvador), crie-t-il en tombant dans l'eau *profonde* (Honduras). *Nico* (Nicaragua) ramasse des pièces sur la *côte riche* (Costa Rica), puis s'achète un chapeau *panama*.
+A Le Belize ne touche que les Caraïbes, le Salvador que le Pacifique.
+=amerique-nord-sud|Les géants des Amériques|Amériques|CAN USA BRA ARG CHL
+T Du froid au piment
+H Une *feuille d'érable* (Canada) tombe sur la *statue de la Liberté* (États-Unis), qui s'envole danser la *samba* (Brésil), puis le *tango* (Argentine), et finit par croquer un long *piment* (Chili).
+A Le Chili est le ruban à l'ouest, l'Argentine le large triangle à l'est.
+=andes|Le nord et l'ouest des Andes|Amériques|VEN COL ECU PER BOL
+T La descente du condor
+H Le condor quitte la petite *Venise* (Venezuela), salue *Colomb* (Colombie), franchit la *ligne* (Équateur), se pose sur un *perroquet* (Pérou) et pleure la mer perdue avec *Bolívar* (Bolivie).
+A On descend le long du Pacifique, puis on rentre dans les terres.
+=guyanes-plata|Guyanes et Río de la Plata|Amériques|GUY SUR PRY URY
+T Quatre discrets
+H *Guy* (Guyana) est *sûr* de lui (Suriname). Son ami est *parmi les terres* (Paraguay), l'autre au *bord* de l'eau (Uruguay).
+A Paraguay : enclavé. Uruguay : au bord de l'Atlantique.
+=europe-ouest|Europe de l'Ouest|Europe|IRL GBR FRA BEL NLD LUX DEU CHE AUT
+T Le petit déjeuner
+H Un *trèfle* (Irlande) dans le *thé* (Royaume-Uni), une *baguette* (France), une *gaufre* (Belgique), un *fromage* rond (Pays-Bas) sur une table de *luxe* (Luxembourg). La *saucisse* (Allemagne) attend le *chocolat* (Suisse) et la *valse* finale (Autriche).
+A Benelux se lit du nord au sud : Pays-Bas, Belgique, Luxembourg.
+=europe-sud|Europe du Sud|Europe|PRT ESP ITA MLT GRC CYP
+T La croisière
+H Le *porto* (Portugal) part d'*Espagne*, glisse le long de la *botte* (Italie), évite un *caillou* (Malte), visite un *temple* (Grèce) et finit avec du *cuivre* (Chypre).
+A D'ouest en est, comme un bateau en Méditerranée.
+=micro-etats|Les micro-États|Europe|AND MCO SMR VAT LIE
+T Les cinq miettes
+H Un *skieur* (Andorre) mise tout au *casino* (Monaco), gravit trois *tours* (Saint-Marin), se confesse au *pape* (Vatican) et se fait refaire les *dents* (Liechtenstein).
+A Deux miettes sont dans la botte italienne : Vatican et Saint-Marin.
+=nordiques|Pays nordiques|Europe|ISL NOR SWE FIN DNK
+T Le vent du nord
+H Un *volcan* (Islande) souffle sur un *fjord* (Norvège), fait trembler l'armoire *IKEA* (Suède), éteint le *sauna* (Finlande) et renverse les *Lego* (Danemark).
+A De gauche à droite : NoSuFi, comme un sushi froid : Norvège, Suède, Finlande.
+=baltes-est|Baltes et Europe de l'Est|Europe|EST LVA LTU BLR UKR MDA RUS
+T Est, Le, Li
+H « L'*EST, LE LIT* » : *Estonie*, *Lettonie*, *Lituanie*, du nord au sud et dans l'ordre alphabétique. Sous le lit, de la neige *blanche* (Biélorussie), du *blé* (Ukraine), du *vin* (Moldavie), et l'*ours* qui dort à côté (Russie).
+A L'ordre alphabétique suffit pour les trois Baltes.
+=europe-centrale|Europe centrale|Europe|POL CZE SVK HUN ROU BGR
+T La descente vers la mer Noire
+H *Chopin* (Pologne) boit une *bière* (Tchéquie) dans une *voiture* (Slovaquie), mange un *goulasch* (Hongrie), croise *Dracula* (Roumanie) et lui offre une *rose* (Bulgarie).
+A La Slovaquie est à l'est de la Tchéquie ; le Danube sépare Roumanie et Bulgarie.
+=balkans|Les Balkans|Europe|SVN HRV BIH SRB MNE UNK MKD ALB
+T La poule en cravate
+H Une *poule* (Slovénie) en *cravate* (Croatie) traverse le *vieux pont* (Bosnie-Herzégovine), joue au *tennis* (Serbie) sur la *montagne noire* (Monténégro). Une *étoile récente* (Kosovo) éclaire une *salade* (Macédoine du Nord) que guette un *aigle* (Albanie).
+A « Sept nains » du nord au sud : la Slovénie touche l'Italie, l'Albanie touche la Grèce.
+=maghreb|Afrique du Nord|Afrique|MAR DZA TUN LBY EGY SDN
+T La caravane
+H Un *tajine* (Maroc) traverse le *géant* (Algérie), glisse sur la *petite pointe* (Tunisie), ouvre un *livre* (Libye) devant la *pyramide* (Égypte) et découvre qu'il y en a encore plus au *sud* (Soudan).
+A MATLÉ : Maroc, Algérie, Tunisie, Libye, Égypte, d'ouest en est.
+=sahel|Le Sahel|Afrique|CPV SEN GMB MRT MLI BFA NER TCD
+T Le rallye
+H Une chanteuse aux *pieds nus* (Cap-Vert) rejoint le *rallye* (Sénégal), qui *tire la langue* (Gambie), prend le *train* du désert (Mauritanie), trouve l'*or* (Mali), un homme *intègre* (Burkina Faso), une *girafe* (Niger) et un *lac* (Tchad).
+A Mauritanie, Mali, Niger, Tchad : la chaîne du désert, d'ouest en est.
+=golfe-guinee-ouest|La côte ouest-africaine|Afrique|GNB GIN SLE LBR CIV GHA TGO BEN NGA
+T Garde Ton Bien
+H Du *cajou* (Guinée-Bissau) contre de l'*alu* (Guinée), un *lion* (Sierra Leone) *libre* (Liberia) sur un *éléphant* (Côte d'Ivoire). Puis le secret : « *Garde* *Ton* *Bien*, *Nigaud* ! » (Ghana, Togo, Bénin, Nigeria).
+A G-T-B-N : les quatre se suivent d'ouest en est.
+=afrique-centrale|Afrique centrale|Afrique|CMR CAF GNQ GAB COG COD STP AGO
+T Les crevettes de l'équateur
+H Des *crevettes* (Cameroun) dansent au *centre* (République centrafricaine), parlent *espagnol* (Guinée équatoriale), se cachent dans la *forêt* (Gabon), traversent le *petit Congo*, puis le *grand Congo*. Le *chocolat* (Sao Tomé) fond dans un *angle* (Angola).
+A Le petit Congo (Brazzaville) est à l'ouest du fleuve, le grand (Kinshasa) à l'est.
+=afrique-est|Afrique de l'Est|Afrique|ERI DJI SOM ETH SSD UGA KEN RWA BDI TZA
+T La Corne et les collines
+H La mer *rouge* (Érythrée), un *port* (Djibouti), le *7* de la corne (Somalie), le *café* (Éthiopie), le *bébé* du monde (Soudan du Sud), la *grue* (Ouganda), le *marathon* (Kenya), deux *cœurs* empilés (Rwanda, Burundi) et le *Kilimandjaro* (Tanzanie).
+A Rwanda au-dessus, Burundi en Bas.
+=afrique-australe|Afrique australe|Afrique|ZMB MWI MOZ ZWE BWA NAM ZAF LSO SWZ
+T Le safari
+H Des *chauves-souris* (Zambie), un long *lac* (Malawi), un *Y* (Mozambique), des *milliards* (Zimbabwe), des *éléphants* (Botswana), une *dune* (Namibie), *Mandela* (Afrique du Sud), un *chapeau* (Lesotho) et un *roseau* (Eswatini).
+A ZaMbie, ZiMbabwe : A avant I, du nord au sud.
+=ocean-indien|Îles de l'océan Indien|Afrique|MDG COM SYC MUS
+T Le lémurien naufragé
+H Un *lémurien* (Madagascar) regarde la *lune* (Comores), pêche un énorme *coco* (Seychelles) et rencontre le fantôme du *dodo* (Maurice).
+A Comores à l'ouest, Maurice à l'est, Seychelles au nord-est.
+=levant|Turquie et Levant|Asie|TUR SYR LBN ISR PSE JOR IRQ
+T Les tulipes de Salomon
+H Une *tulipe* (Turquie) lavée au *savon* (Syrie) pousse sous un *cèdre* (Liban), près d'une *étoile* (Israël) et d'une *clé* (Palestine). On l'apporte à *Pétra* (Jordanie), puis à *Babylone* (Irak).
+A Sur la côte, du nord au sud : Turquie, Syrie, Liban, Israël.
+=golfe|Péninsule Arabique et Iran|Asie|SAU KWT BHR QAT ARE OMN YEM IRN
+T Le tour de la botte
+H Une *épée* (Arabie saoudite) plantée dans un *puits* (Koweït), *deux mers* (Bahreïn), un *pouce* levé (Qatar), une *tour* géante (Émirats), un *poignard* (Oman), un *café* moka (Yémen) ; en face, un *chat* persan regarde (Iran).
+A Le long du Golfe, du nord au sud : K-B-Q-E-O.
+=caucase-asie-centrale|Caucase et Asie centrale|Asie|GEO ARM AZE KAZ UZB TKM KGZ TJK AFG
+T Géo, Arme, Aze puis les « -stan »
+H *Géo* s'*arme* et vise l'*as* (Géorgie, Arménie, Azerbaïdjan). Une *fusée* (Kazakhstan) survole un *algorithme* (Ouzbékistan), un *cratère* en feu (Turkménistan), une *yourte* (Kirghizistan), une *douche* du lundi (Tadjikistan) et un *cerf-volant* (Afghanistan).
+A L'Ouzbékistan est au centre : il touche tous les autres « -stan » du groupe.
+=asie-sud|Asie du Sud|Asie|PAK IND NPL BTN BGD LKA MDV
+T Le thé de l'Everest
+H Un *ballon* (Pakistan) roule jusqu'au *Taj Mahal* (Inde), monte sur l'*Everest* (Népal), rencontre un *dragon* heureux (Bhoutan), tombe dans le *delta* (Bangladesh), devient *larme* (Sri Lanka) puis *lagon* (Maldives).
+A Népal puis Bhoutan, d'ouest en est.
+=asie-est|Asie de l'Est|Asie|CHN MNG PRK KOR JPN TWN
+T Le coq
+H Un *coq* (Chine) porte un *cavalier* (Mongolie). Sous son bec, une *fusée* (Corée du Nord), un *téléphone* (Corée du Sud), un *sushi* (Japon) et une *puce* (Taïwan).
+A La Corée du Nord touche la Chine, celle du Sud regarde le Japon.
+=asie-sud-est|Asie du Sud-Est|Asie|MMR THA LAO KHM VNM MYS SGP BRN IDN PHL TLS
+T L'éléphant et le dragon
+H Un *cerf-volant* (Birmanie) s'accroche à un *éléphant* (Thaïlande) qui perd ses *clés* (Laos) dans un *temple* (Cambodge) gardé par un *dragon* (Viêt Nam). Sa trompe touche deux *tours* (Malaisie), un *lion-poisson* (Singapour), un *sultan* (Brunei), un *varan* (Indonésie), un *roi Philippe* (Philippines) et un *crocodile* (Timor oriental).
+A Le Laos est le seul sans mer.
+=oceanie-ouest|Australie et Mélanésie|Océanie|AUS NZL PNG SLB VUT FJI
+T Le kangourou plongeur
+H Un *kangourou* (Australie) en *botte* (Nouvelle-Zélande) suit un *oiseau de paradis* (Papouasie), écoute le sage *Salomon*, saute à l'*élastique* (Vanuatu) et boit de l'*eau* minérale (Fidji).
+A Papouasie, Salomon, Vanuatu, Fidji : une ligne qui descend vers le sud-est.
+=oceanie-iles|Micronésie et Polynésie|Océanie|PLW FSM MHL NRU KIR TUV WSM TON
+T La plongée en bikini
+H Une *méduse* (Palaos) roule sur une *roue* de pierre (Micronésie), enfile un *bikini* (Îles Marshall), ne trouve *rien* (Nauru), fête le *Nouvel An* (Kiribati), regarde la *télé* (Tuvalu, « .tv »), *saute* un jour (Samoa) et salue le *roi* (Tonga).
+A D'ouest en est au nord, puis on descend vers Tonga.

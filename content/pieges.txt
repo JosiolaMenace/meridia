@@ -1,0 +1,18 @@
+Tchad ou Roumanie ?|TCD ROU|Presque identiques. Le bleu du Tchad est un peu plus foncé : l'Afrique a la nuit plus profonde.
+Indonésie, Monaco, Pologne|IDN MCO POL|Indonésie et Monaco : rouge en haut (l'Indonésie est plus allongée). La Pologne est à l'envers : blanc en haut, comme la neige.
+Irlande ou Côte d'Ivoire ?|IRL CIV|Le vert côté mât pour l'Irlande : le vert passe en premier au pays du trèfle. L'orange d'abord pour la Côte d'Ivoire.
+Pays-Bas ou Luxembourg ?|NLD LUX|Le bleu du Luxembourg est bleu ciel, plus « luxueux » et léger.
+Australie ou Nouvelle-Zélande ?|AUS NZL|L'Australie a des étoiles blanches et une grosse étoile sous l'Union Jack. La Nouvelle-Zélande a quatre étoiles rouges.
+Mali, Guinée, Sénégal|MLI GIN SEN|Le Sénégal a une étoile. La Guinée commence par le rouge, le Mali par le vert.
+Norvège ou Islande ?|NOR ISL|L'Islande a le fond bleu (la glace) et la croix rouge (le feu). La Norvège est l'inverse.
+Colombie, Équateur, Venezuela|COL ECU VEN|Héritage de la Grande Colombie. Venezuela : arc d'étoiles. Équateur : condor. Colombie : rien, et une demi-bande jaune.
+Russie, Slovaquie, Slovénie|RUS SVK SVN|Blanc-bleu-rouge. Slovaquie : grande croix double. Slovénie : trois sommets et des étoiles. Russie : rien.
+Honduras, Nicaragua, Salvador|HND NIC SLV|Honduras : cinq étoiles. Nicaragua : triangle. Salvador : armoiries avec couronne de laurier.
+Inde ou Niger ?|IND NER|L'Inde a une roue bleue à 24 rayons, le Niger un soleil orange.
+Bangladesh, Japon, Palaos|BGD JPN PLW|Un disque sur fond uni : rouge sur vert, rouge sur blanc, jaune sur bleu.
+Qatar ou Bahreïn ?|QAT BHR|Bahreïn : rouge vif, cinq dents. Qatar : bordeaux, neuf dents, très allongé.
+Italie ou Mexique ?|ITA MEX|Le Mexique ajoute l'aigle au serpent et son vert est plus foncé.
+Autriche ou Lettonie ?|AUT LVA|La Lettonie est rouge très sombre, avec une bande blanche plus mince.
+Jordanie ou Palestine ?|JOR PSE|Seule la Jordanie a une étoile blanche dans le triangle.
+Guinée ou Mali… et Cameroun ?|CMR GIN MLI|Le Cameroun a une étoile jaune sur la bande rouge centrale.
+États-Unis, Liberia, Malaisie|USA LBR MYS|Liberia : une seule étoile. Malaisie : croissant et étoile jaunes.

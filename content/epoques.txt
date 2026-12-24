@@ -1,0 +1,25 @@
+bc500|-500|Cités grecques et Empire perse|L'Empire achéménide s'étend de l'Indus à la mer Égée. Face à lui, de petites cités grecques inventent la démocratie.
+bc323|-323|L'empire d'Alexandre|En treize ans de règne, Alexandre a conquis un territoire allant de la Grèce à l'Inde. Il meurt cette année-là, et ses généraux se le partagent.
+bc200|-200|Les héritiers et les Han|Séleucides et Ptolémées se disputent l'Orient. La Chine est réunie sous les Han, l'Inde sous les Maurya déclinants.
+bc1|1|Rome et la Chine des Han|Deux géants dominent les extrémités de l'Eurasie, reliés par la route de la soie. Entre eux, les Parthes.
+400|400|Rome coupée en deux|L'Empire romain est divisé entre Occident et Orient. À l'est de l'Europe, les Huns approchent.
+600|600|À la veille de l'islam|Byzance et la Perse sassanide s'épuisent dans leurs guerres. En Europe, les royaumes francs et wisigoths ont remplacé Rome.
+800|800|Charlemagne et les Abbassides|Charlemagne est couronné empereur à Rome. Le califat abbasside rayonne depuis Bagdad.
+1000|1000|Vikings, Song et califes|Les Vikings touchent l'Amérique, la Chine des Song invente et commerce, et le monde musulman compte plusieurs califes.
+1200|1200|Avant la tempête mongole|Les croisades se succèdent. Dans la steppe, Temüjin rassemble les tribus et deviendra Gengis Khan en 1206.
+1279|1279|L'Empire mongol à son apogée|Kubilai Khan achève la conquête de la Chine. Les khanats mongols couvrent la plus grande part de l'Eurasie.
+1400|1400|Tamerlan et les Ming|Tamerlan ravage le Proche-Orient. Les Ming ont chassé les Mongols de Chine et l'Europe se relève de la peste noire. La Mongolie, teintée ici comme la Chine, leur échappe en réalité.
+1492|1492|Le monde avant la rencontre|Colomb traverse l'Atlantique. L'Amérique est alors peuplée de centaines de nations, ici représentées par leurs territoires.
+1530|1530|Le temps des conquistadors|L'Espagne a pris Mexico et s'apprête à attaquer les Incas. Soliman assiège Vienne, Babur fonde l'empire moghol.
+1600|1600|L'âge des compagnies|L'Espagne domine les Amériques. L'Angleterre puis les Provinces-Unies créent leurs compagnies des Indes orientales.
+1700|1700|Empires et comptoirs|La Nouvelle-France s'étire jusqu'au Mississippi, les Qing gouvernent la Chine et la traite atlantique s'intensifie.
+1783|1783|Naissance des États-Unis|Le traité de Paris reconnaît l'indépendance américaine. La Pologne est en train d'être dépecée par ses voisins.
+1815|1815|L'Europe du congrès de Vienne|Napoléon est vaincu et les monarchies redessinent l'Europe. L'Amérique latine se soulève contre l'Espagne.
+1880|1880|Avant le partage de l'Afrique|L'Allemagne et l'Italie sont unifiées. L'essentiel de l'Afrique est encore indépendant : la conférence de Berlin s'ouvrira en 1884.
+1914|1914|Le monde des empires coloniaux|Presque toute l'Afrique est colonisée. L'attentat de Sarajevo va précipiter la chute de quatre empires.
+1920|1920|Les traités de paix|L'Autriche-Hongrie a disparu, la Pologne renaît. Les vainqueurs se partagent le Proche-Orient ottoman.
+1938|1938|La marche à la guerre|L'Allemagne annexe l'Autriche, l'Italie occupe l'Éthiopie et le Japon envahit la Chine.
+1945|1945|Un monde occupé|L'Allemagne, l'Autriche, la Corée et le Japon sont sous occupation. L'ONU est fondée par 51 États.
+1960|1960|L'année de l'Afrique|Dix-sept pays africains deviennent indépendants. L'Europe est coupée en deux par le rideau de fer.
+1994|1994|Après la guerre froide|L'URSS a éclaté en quinze États, la Yougoslavie se déchire, et l'Afrique du Sud élit Nelson Mandela.
+2025|Aujourd'hui|197 pays sur la carte|193 membres de l'ONU, plus le Vatican, la Palestine, le Kosovo et Taïwan, au statut discuté. Le Soudan du Sud est le plus récent.

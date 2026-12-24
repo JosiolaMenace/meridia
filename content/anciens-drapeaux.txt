@@ -1,0 +1,72 @@
+# CODE|années|fichier Commons|nom|note
+FRA|1790-1794|Flag of France (1790–1794).svg|Premier drapeau tricolore|Les couleurs sont dans l'ordre inverse : rouge, blanc, bleu.
+FRA|1814-1830|Flag of the Kingdom of France (1814-1830).svg|Restauration|Le blanc des Bourbons remplace le tricolore, rétabli en 1830.
+FRA|1940-1944|Flag of Free France (1940-1944).svg|France libre|Le tricolore frappé de la croix de Lorraine du général de Gaulle.
+DEU|1867-1918|Flag of the German Empire.svg|Empire allemand|Noir et blanc de la Prusse, blanc et rouge des villes hanséatiques.
+DEU|1949-1990|Flag of East Germany.svg|Allemagne de l'Est (RDA)|Marteau, compas et épis : ouvriers, intellectuels et paysans. Emblème ajouté en 1959.
+RUS|1858-1896|Flag of the Russian Empire (black-yellow-white).svg|Empire russe|Le drapeau noir, jaune et blanc des Romanov.
+RUS|1922-1991|Flag of the Soviet Union.svg|Union soviétique|Faucille et marteau : l'union des paysans et des ouvriers.
+RUS|1991-1993|Flag of Russia (1991-1993).svg|Russie de 1991|Des teintes plus claires que l'actuel drapeau, foncé en 1993.
+USA|1777-1795|Flag of the United States (1777–1795).svg|Treize étoiles|Une étoile et une bande pour chacune des treize colonies.
+USA|1795-1818|Flag of the United States (1795–1818).svg|Quinze étoiles, quinze bandes|C'est lui qui inspira l'hymne américain en 1814.
+USA|1861-1863|Flag of the United States (1861-1863).svg|Trente-quatre étoiles|Les États sécessionnistes y gardaient leur étoile pendant la guerre civile.
+USA|1912-1959|Flag of the United States (1912-1959).svg|Quarante-huit étoiles|Avant l'entrée de l'Alaska et d'Hawaï.
+GBR|1606-1801|Flag of Great Britain (1707–1800).svg|Premier Union Jack|Angleterre et Écosse, sans la croix rouge irlandaise de saint Patrick.
+ITA|1861-1946|Flag of Italy (1861–1946).svg|Royaume d'Italie|Les armes de la maison de Savoie disparaissent avec la monarchie.
+ESP|1785-1873|Flag of Spain (1785–1873, 1875–1931).svg|Monarchie espagnole|Rouge et jaune choisis pour être vus de loin en mer.
+ESP|1931-1939|Flag of Spain (1931–1939).svg|Seconde République|La bande violette distingue la République.
+ESP|1945-1977|Flag of Spain (1945–1977).svg|Espagne de Franco|L'aigle de saint Jean porte les armes du régime.
+PRT|1830-1910|Flag of Portugal (1830–1910).svg|Monarchie portugaise|Bleu et blanc, remplacés par le vert et le rouge républicains.
+CHN|1889-1912|Flag of China (1889–1912).svg|Dynastie Qing|Le dragon d'azur poursuit une perle rouge.
+CHN|1912-1928|Flag of China (1912–1928).svg|Cinq races sous une union|Une bande pour les Han, Mandchous, Mongols, Hui et Tibétains.
+CHN|1928-1949|Flag of the Republic of China.svg|République de Chine|Ce drapeau est toujours celui de Taïwan.
+JPN|1870-1999|Flag of Japan (1870–1999).svg|Ancien Hinomaru|Le disque était légèrement décalé vers la hampe.
+IRN|1964-1980|State flag of Iran (1964–1980).svg|Iran du chah|Le lion et le soleil, supprimés après la révolution islamique.
+IRQ|1924-1959|Flag of Iraq (1921–1959).svg|Royaume d'Irak|Couleurs panarabes. Selon les sources, les deux étoiles évoquent les Arabes et les Kurdes, ou le Tigre et l'Euphrate.
+IRQ|1959-1963|Flag of Iraq (1959–1963).svg|République de Qasim|Le soleil jaune évoque les Kurdes.
+IRQ|1991-2004|Flag of Iraq (1991–2004).svg|Irak de Saddam Hussein|La formule « Dieu est grand » est ajoutée entre les étoiles.
+AFG|1931-1973|Flag of Afghanistan (1931–1973).svg|Royaume d'Afghanistan|Noir, rouge, vert, avec une mosquée au centre.
+AFG|2013-2021|Flag of Afghanistan (2013–2021).svg|République islamique|Les talibans imposent un drapeau blanc en 2021, mais l'ONU utilise toujours celui-ci.
+ETH|1897-1974|Flag of Ethiopia (1897–1974).svg|Empire d'Éthiopie|Le lion de Juda. Ces couleurs ont inspiré le panafricanisme.
+ZAF|1928-1994|Flag of South Africa (1928–1994).svg|Afrique du Sud de l'apartheid|Remplacé le jour des premières élections libres, en 1994.
+CAN|1922-1957|Flag of Canada (1921–1957).svg|Red Ensign canadien|Utilisé avant l'unifolié.
+CAN|1957-1965|Flag of Canada (1957–1965).svg|Dernier Red Ensign|La feuille d'érable s'impose seule le 15 février 1965.
+GRC|1822-1978|Flag of Greece (1822-1978).svg|Croix grecque|Drapeau terrestre du pays, écarté sous la dictature des colonels, puis seul drapeau national de 1975 à 1978.
+EGY|1923-1958|Flag of Egypt (1922–1958).svg|Royaume d'Égypte|Un croissant et trois étoiles sur fond vert.
+EGY|1958-1972|Flag of the United Arab Republic (1958–1971).svg|République arabe unie|Deux étoiles : l'Égypte et la Syrie unies de 1958 à 1961.
+LBY|1977-2011|Flag of Libya (1977–2011).svg|Libye de Kadhafi|Le seul drapeau national d'une seule couleur, sans motif.
+SYR|1980-2024|Flag of the United Arab Republic (1958–1971), Flag of Syria (1980–2024).svg|Syrie des Assad|Remplacé fin 2024 par le drapeau vert, blanc et noir à trois étoiles.
+KHM|1976-1979|Flag of Democratic Kampuchea.svg|Kampuchéa démocratique|Drapeau du régime des Khmers rouges.
+MMR|1974-2010|Flag of Myanmar (1974–2010).svg|Birmanie socialiste|Quatorze étoiles pour les divisions du pays.
+RWA|1962-2001|Flag of Rwanda (1962–2001).svg|Ancien drapeau rwandais|Abandonné car associé au génocide de 1994.
+COD|1971-1997|Flag of Zaire (1971–1997).svg|Zaïre|La main au flambeau du régime de Mobutu.
+COD|1966-1971|Flag of the Democratic Republic of the Congo (1966–1971).svg|Congo-Kinshasa|Un dessin repris presque à l'identique depuis 2006.
+VEN|1954-2006|Flag of Venezuela (1954–2006).svg|Venezuela à sept étoiles|Une huitième étoile est ajoutée en 2006 en hommage à Bolívar.
+GEO|1990-2004|Flag of Georgia (1990–2004).svg|Géorgie indépendante|Remplacé par les cinq croix après la révolution des Roses.
+BLR|1991-1995|Flag of Belarus (1918, 1991–1995).svg|Blanc-rouge-blanc|Devenu le symbole de l'opposition au président Loukachenko.
+UKR|1949-1991|Flag of the Ukrainian Soviet Socialist Republic.svg|Ukraine soviétique|La bande bleue la distinguait des autres républiques soviétiques.
+ROU|1965-1989|Flag of Romania (1965–1989).svg|Roumanie de Ceaușescu|En 1989, les insurgés découpèrent l'emblème au centre.
+BGR|1971-1990|Flag of Bulgaria (1971–1990).svg|Bulgarie communiste|Le lion et l'étoile rouge disparaissent en 1990.
+HUN|1949-1956|Flag of Hungary (1949-1956).svg|Hongrie stalinienne|Drapeau troué par les insurgés de Budapest en 1956.
+ALB|1946-1992|Flag of Albania (1946–1992).svg|Albanie communiste|L'aigle à deux têtes portait une étoile.
+MKD|1992-1995|Flag of Macedonia (1992–1995).svg|Soleil de Vergina|Abandonné après un conflit symbolique avec la Grèce.
+TUR|1844-1922|Flag of the Ottoman Empire (1844–1922).svg|Empire ottoman|Presque identique au drapeau turc actuel.
+IND|1931-1947|1931 Flag of India.svg|Drapeau au rouet|Le rouet de Gandhi cède la place à la roue d'Ashoka en 1947.
+IND|1880-1947|British Raj Red Ensign.svg|Empire des Indes|Pavillon rouge avec l'étoile de l'Inde.
+VNM|1955-1975|Flag of South Vietnam.svg|Sud-Viêt Nam|Trois bandes rouges pour les trois régions du pays.
+MNG|1945-1992|Flag of the People's Republic of Mongolia (1945–1992).svg|Mongolie communiste|L'étoile dorée au sommet du soyombo est retirée en 1992.
+MWI|2010-2012|Flag of Malawi (2010–2012).svg|Soleil plein|Un drapeau qui ne dura que deux ans.
+BRA|1822-1889|Flag of Empire of Brazil (1822–1870).svg|Empire du Brésil|Vert des Bragance, jaune des Habsbourg. Ici la version à 19 étoiles ; une vingtième s'ajoute au milieu du XIXe siècle.
+MEX|1864-1867|Flag of Mexico (1864-1867).svg|Second Empire mexicain|Le règne de Maximilien, soutenu par Napoléon III.
+HTI|1964-1986|Flag of Haiti (1964–1986).svg|Haïti des Duvalier|Le bleu fut remplacé par le noir pendant la dictature.
+MRT|1959-2017|Flag of Mauritania (1959–2017).svg|Mauritanie sans rouge|Deux bandes rouges sont ajoutées en 2017.
+NLD|1572-1660|Prinsenvlag.svg|Drapeau du Prince|Orange, blanc, bleu : l'orange de Guillaume d'Orange vira au rouge.
+SRB|1946-1992|Flag of Yugoslavia (1946-1992).svg|Yougoslavie socialiste|Six républiques réunies sous l'étoile rouge de Tito.
+ZWE|1968-1979|Flag of Rhodesia (1968–1979).svg|Rhodésie|Le régime de la minorité blanche avant l'indépendance de 1980.
+LSO|1987-2006|Flag of Lesotho (1987–2006).svg|Lesotho au bouclier|Remplacé par le chapeau basotho en 2006.
+SYC|1977-1996|Flag of Seychelles (1977–1996).svg|Seychelles socialistes|Rouge et vert séparés par une vague blanche.
+SDN|1956-1970|Flag of Sudan (1956–1970).svg|Soudan de l'indépendance|Le Nil, le désert et les cultures.
+AUT|1867-1918|Flag of Austria-Hungary (1867-1918).svg|Empire des Habsbourg|Le noir et le jaune de la dynastie, remplacés par le rouge et le blanc de la république.
+KOR|1897-1910|Flag of Korea (1899).svg|Empire coréen|Le taegeuk, déjà entouré de quatre trigrammes.
+NIC|1896-1898|Flag of the Greater Republic of Central America (1898).svg|Union centraméricaine|Le bleu et le blanc relient encore cinq pays d'Amérique centrale.
+COL|1821-1831|Flag of the Gran Colombia.svg|Grande Colombie|L'État de Bolívar réunissait Colombie, Venezuela, Équateur et Panama.
