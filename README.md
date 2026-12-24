@@ -7,16 +7,17 @@
 **Méridia est une application gratuite et open source pour Mac et Windows.** Elle aide à apprendre les 197 pays du monde, leurs capitales et leurs drapeaux, avec une carte interactive, des histoires à retenir, des quiz de géographie et des cartes historiques de −500 à aujourd'hui. Elle est en français et fonctionne sans compte ni connexion.
 
 <p align="center">
+  <a href="https://josiolamenace.github.io/meridia/"><b>Site</b></a> ·
   <a href="https://github.com/JosiolaMenace/meridia/releases/latest"><b>Télécharger</b></a> ·
-  <a href="https://github.com/JosiolaMenace/meridia/releases/download/v1.1.1/meridia-demo.mp4"><b>Vidéo de démo (90 s)</b></a> ·
+  <a href="https://josiolamenace.github.io/meridia/#video"><b>Vidéo de démo (90 s)</b></a> ·
   <a href="#apprendre-la-géographie-avec-méridia"><b>Fonctions</b></a> ·
   <a href="#questions-fréquentes"><b>Questions</b></a> ·
   <a href="#english"><b>English</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/JosiolaMenace/meridia/releases/download/v1.1.1/meridia-demo.mp4"><img src="docs/images/meridia-demo-extrait.webp" alt="Extrait animé de Méridia : globe à faire tourner, parcours des Antilles, frontières à travers l'histoire et quiz sur les pays d'Europe" width="900"></a>
-  <br><sub>Un extrait. Clique dessus pour télécharger la vidéo complète, avec le son (90 s, 9 Mo).</sub>
+  <a href="https://josiolamenace.github.io/meridia/#video"><img src="docs/images/meridia-demo-extrait.webp" alt="Extrait animé de Méridia : globe à faire tourner, parcours des Antilles, frontières à travers l'histoire et quiz sur les pays d'Europe" width="900"></a>
+  <br><sub>Un extrait. Clique dessus pour voir la vidéo complète, avec le son.</sub>
 </p>
 
 ## Apprendre la géographie avec Méridia
